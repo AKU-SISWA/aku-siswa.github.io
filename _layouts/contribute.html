@@ -1,12 +1,19 @@
 ---
 layout: default
 ---
+{%- comment -%}
+  Sumbangan / Contribute page. All text comes from _data/contribute.yml,
+  which is the "Sumbangan" section in Pages CMS.
+{%- endcomment -%}
 {%- assign L = page.lang | default: "ms" -%}
-{%- assign s = site.data.settings -%}
+{%- assign c = site.data.contribute -%}
 {%- assign t = site.data.i18n.sections -%}
-{%- assign k_ben = "sponsor_benefits_" | append: L -%}
+{%- assign k_lead = "lead_" | append: L -%}
+{%- assign k_ben = "benefits_" | append: L -%}
+{%- assign k_steps = "steps_" | append: L -%}
+{%- assign k_note = "note_" | append: L -%}
 
-{%- assign lead = t.support_us_text[L] -%}
+{%- assign lead = c[k_lead] | default: t.support_us_text[L] -%}
 {% include page-head.html lead=lead %}
 
 <section class="section">
@@ -14,7 +21,7 @@ layout: default
     <div class="target glass reveal">
       <div class="target-shine" aria-hidden="true"></div>
       <p class="target-label">{{ t.target[L] }}</p>
-      <p class="target-amount">{% if s.target_amount != "" %}{{ s.target_amount }}{% else %}{% include ph.html label="RM ..." %}{% endif %}</p>
+      <p class="target-amount">{% if c.target_amount and c.target_amount != "" %}{{ c.target_amount }}{% else %}{% include ph.html label="RM ..." %}{% endif %}</p>
       {% include donate-button.html class="btn--lg" %}
     </div>
   </div>
@@ -24,9 +31,9 @@ layout: default
   <div class="container grid grid--2">
     <article class="card glass tilt reveal">
       <h2 class="card-title">{{ t.benefits[L] }}</h2>
-      {%- if s[k_ben] and s[k_ben].size > 0 -%}
+      {%- if c[k_ben] and c[k_ben].size > 0 -%}
       <ul class="ticks">
-        {%- for b in s[k_ben] %}<li>{{ b }}</li>{% endfor -%}
+        {%- for b in c[k_ben] %}<li>{{ b }}</li>{% endfor -%}
       </ul>
       {%- else -%}
       <p>{% include ph.html label="Manfaat penaja / Sponsor benefits" %}</p>
@@ -34,12 +41,12 @@ layout: default
     </article>
     <article class="card glass tilt reveal" style="--d: 1">
       <h2 class="card-title">{{ t.how_to[L] }}</h2>
+      {%- if c[k_steps] and c[k_steps].size > 0 %}
       <ol class="steps">
-        <li>{% if L == "ms" %}Tekan butang <strong>Sumbang</strong>.{% else %}Press the <strong>Contribute</strong> button.{% endif %}</li>
-        <li>{% if L == "ms" %}Isi borang: wang, barangan atau sukarelawan.{% else %}Fill in the form: money, goods or volunteering.{% endif %}</li>
-        <li>{% if L == "ms" %}Pasukan kami akan menghubungi anda.{% else %}Our team will contact you.{% endif %}</li>
+        {%- for st in c[k_steps] %}<li>{{ st }}</li>{% endfor -%}
       </ol>
-      <p class="muted">{% if L == "ms" %}Tiada bayaran dibuat di laman ini.{% else %}No payment is made on this site.{% endif %}</p>
+      {%- endif %}
+      {%- if c[k_note] and c[k_note] != "" %}<p class="muted">{{ c[k_note] }}</p>{% endif %}
       {% include donate-button.html %}
     </article>
   </div>

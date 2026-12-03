@@ -8,6 +8,6 @@
   {%- assign parts = m.name | remove: "Dr. " | remove: "En. " | remove: "Pn. " | split: " " -%}
   <div class="avatar avatar--initials" aria-hidden="true">{{ parts[0] | slice: 0 }}{{ parts[1] | slice: 0 }}</div>
   {%- endif -%}
-  <h4>{% if m.name != "" %}{{ m.name }}{% else %}{% include ph.html %}{% endif %}</h4>
-  <p class="role">{% if m[k_role] != "" %}{{ m[k_role] }}{% else %}{% include ph.html label="Jawatan / Role" %}{% endif %}</p>
+  <h4>{% if m.name and m.name != "" %}{{ m.name }}{% else %}{% include ph.html %}{% endif %}</h4>
+  <p class="role">{% if m[k_role] and m[k_role] != "" %}{{ m[k_role] }}{% else %}{% include ph.html label="Jawatan / Role" %}{% endif %}</p>
 </article>

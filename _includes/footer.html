@@ -3,7 +3,7 @@
   <div class="footer-glow" aria-hidden="true"></div>
   <div class="container footer-inner">
     <div>
-      <img class="footer-logo" src="{{ site.data.settings.logo_white | relative_url }}" alt="Aspirasi Komuniti Unggul" width="260" height="99" loading="lazy">
+      <img class="footer-logo" src="{{ site.data.settings.logo_white | default: '/assets/img/logo-full-white.webp' | relative_url }}" alt="Aspirasi Komuniti Unggul" width="260" height="99" loading="lazy">
       <p>{{ site.full_name }} · {{ site.organiser }}</p>
       <p class="footer-slogan">“{{ site.data.i18n.ui.slogan[L] }}”</p>
     </div>

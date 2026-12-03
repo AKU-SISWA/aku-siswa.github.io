@@ -12,7 +12,6 @@ content:
     type: file
     path: _data/settings.yml
     fields:
-      - { name: target_amount, label: "Jumlah sasaran / Target amount (cth. RM 50,000) – kosongkan jika belum sah", type: string }
       - { name: siri3_care_packs, label: "Bilangan pek penjagaan Siri 3 / Siri 3 care packs – kosongkan jika belum sah", type: string }
       - { name: session, label: "Sesi / Session (cth. Sesi 2026/2027)", type: string }
       - { name: logo, label: "Logo penuh (teks gelap) / Full logo (dark text)", type: image }
@@ -30,12 +29,8 @@ content:
       - { name: villages_en, label: "Kg. Senangkar & Kg. Abu (EN)", type: text }
       - { name: student_impact_ms, label: "Impak kepada mahasiswa (BM)", type: string, list: true }
       - { name: student_impact_en, label: "Impact on students (EN)", type: string, list: true }
-      - { name: sponsor_benefits_ms, label: "Manfaat penaja (BM)", type: string, list: true }
-      - { name: sponsor_benefits_en, label: "Sponsor benefits (EN)", type: string, list: true }
       - { name: sponsors_intro_ms, label: "Ayat pengenalan penaja (BM)", type: string }
       - { name: sponsors_intro_en, label: "Sponsors intro line (EN)", type: string }
-      - { name: google_form_ms, label: "Pautan Google Form (BM) / Google Form link (BM)", type: string }
-      - { name: google_form_en, label: "Pautan Google Form (EN) / Google Form link (EN) – boleh sama / can be the same", type: string }
       - { name: contact_email, label: "E-mel untuk dihubungi / Contact e-mail", type: string }
       - { name: contact_phone, label: "Telefon / Phone", type: string }
       - { name: contact_address_ms, label: "Alamat (BM)", type: text }
@@ -43,6 +38,23 @@ content:
       - { name: instagram, label: "Pautan Instagram / Instagram link", type: string }
       - { name: facebook, label: "Pautan Facebook / Facebook link", type: string }
       - { name: tiktok, label: "Pautan TikTok / TikTok link", type: string }
+
+  - name: contribute
+    label: "Sumbangan / Contribute"
+    type: file
+    path: _data/contribute.yml
+    fields:
+      - { name: target_amount, label: "Jumlah sasaran / Target amount (cth. RM 50,000) – kosongkan jika belum sah / leave empty if not confirmed", type: string }
+      - { name: google_form_ms, label: "Pautan Google Form (BM) / Google Form link (BM)", type: string }
+      - { name: google_form_en, label: "Pautan Google Form (EN) – boleh sama / can be the same", type: string }
+      - { name: lead_ms, label: "Ayat di bawah tajuk (BM)", type: text }
+      - { name: lead_en, label: "Line under the title (EN)", type: text }
+      - { name: benefits_ms, label: "Manfaat untuk penaja (BM)", type: string, list: true }
+      - { name: benefits_en, label: "Benefits for sponsors (EN)", type: string, list: true }
+      - { name: steps_ms, label: "Cara menyumbang – langkah (BM)", type: string, list: true }
+      - { name: steps_en, label: "How to contribute – steps (EN)", type: string, list: true }
+      - { name: note_ms, label: "Nota kecil (BM)", type: string }
+      - { name: note_en, label: "Small note (EN)", type: string }
 
   - name: projects
     label: "Projek / Projects"

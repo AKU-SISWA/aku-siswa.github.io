@@ -14,7 +14,7 @@ To remove an editor later: Collaborators → remove their e-mail.
 
 ## How to edit (no coding needed)
 1. Go to https://app.pagescms.org, choose **Sign in with email**, enter your e-mail and click the link you receive. Open the repository.
-2. Pick a section on the left: Tetapan Umum, Projek, Garis Masa, Barisan Kepimpinan, Anugerah, Galeri, Penaja.
+2. Pick a section on the left: Tetapan Umum, Sumbangan, Projek, Garis Masa, Barisan Kepimpinan, Anugerah, Galeri, Penaja.
 3. Fill in both the **BM** and **EN** box for every text.
 4. Leave a box empty if the information is not confirmed yet. The site then shows a yellow
    "[Akan dikemas kini / To be updated]" label instead of guessing.
@@ -22,7 +22,7 @@ To remove an editor later: Collaborators → remove their e-mail.
 
 Photos: click a photo box, upload the picture (it is saved in `assets/img/uploads/`). Use JPG/WebP under about 1 MB if possible.
 
-Contribution form: it is a Google Form. Paste its link in **Tetapan Umum → Pautan Google Form (BM)** and **(EN)** (the same link is fine). Answers appear in the form's **Responses** tab in Google Forms / Google Sheets.
+Contribution form: it is a Google Form. Paste its link in **Sumbangan → Pautan Google Form (BM)** and **(EN)** (the same link is fine). Answers appear in the form's **Responses** tab in Google Forms / Google Sheets.
 
 Rules: only upload original photos you have permission to use. Never add IC numbers or bank details.
 

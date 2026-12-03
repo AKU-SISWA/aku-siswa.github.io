@@ -27,8 +27,8 @@ layout: default
       <h1 class="hero-title reveal">AKU-<span class="grad-text">SISWA</span></h1>
       <p class="hero-sub reveal">{{ site.full_name }}</p>
       <p class="hero-slogan reveal">“{{ ui.slogan[L] }}”</p>
-      {%- if ui.slogan_note[L] != "" %}<p class="hero-note reveal">{{ ui.slogan_note[L] }}</p>{% endif %}
-      <p class="hero-intro reveal">{% if s[k_intro] != "" %}{{ s[k_intro] }}{% else %}{% include ph.html label="Pengenalan ringkas / Short intro" %}{% endif %}</p>
+      {%- if ui.slogan_note[L] and ui.slogan_note[L] != "" %}<p class="hero-note reveal">{{ ui.slogan_note[L] }}</p>{% endif %}
+      <p class="hero-intro reveal">{% if s[k_intro] and s[k_intro] != "" %}{{ s[k_intro] }}{% else %}{% include ph.html label="Pengenalan ringkas / Short intro" %}{% endif %}</p>
       <div class="hero-actions reveal">
         {% include donate-button.html class="btn--lg" %}
         <a class="btn btn--glass magnetic btn--lg" href="{{ projects_page.url | relative_url }}">{{ ui.learn_more[L] }} <span aria-hidden="true">→</span></a>
@@ -36,7 +36,7 @@ layout: default
     </div>
     <div class="hero-visual reveal">
       <div class="logo-orb tilt">
-        <img src="{{ s.logo | relative_url }}" alt="Logo Aspirasi Komuniti Unggul" width="900" height="343">
+        <img src="{{ s.logo | default: '/assets/img/logo-full.webp' | relative_url }}" alt="Logo Aspirasi Komuniti Unggul" width="900" height="343">
       </div>
     </div>
   </div>

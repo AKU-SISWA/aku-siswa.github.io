@@ -25,7 +25,7 @@ layout: default
         {%- if p.focus %}<span class="tag tag--{{ p.focus }}">{{ t[fkey][L] }}</span>{% endif %}
         <h2 class="card-title">{{ ptitle }}</h2>
         <p class="label">{{ t.problem[L] }}</p>
-        {%- if p[k_sum] != "" -%}<p>{{ p[k_sum] }}</p>{%- else -%}<p>{% include ph.html label="Penerangan projek / Project description" %}</p>{%- endif -%}
+        {%- if p[k_sum] and p[k_sum] != "" -%}<p>{{ p[k_sum] }}</p>{%- else -%}<p>{% include ph.html label="Penerangan projek / Project description" %}</p>{%- endif -%}
         {%- if p[k_act] and p[k_act].size > 0 %}
         <p class="label">{{ t.activities[L] }}</p>
         <ul class="ticks">

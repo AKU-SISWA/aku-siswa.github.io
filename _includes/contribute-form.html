@@ -1,16 +1,16 @@
 {%- comment -%}
   Contribution pop-up. Shows the Google Form inside the pop-up.
-  The form link lives in _data/settings.yml (google_form_ms / google_form_en)
+  The form link lives in _data/contribute.yml (google_form_ms / google_form_en)
   and can be changed in Pages CMS. The Google Form itself is built in
   Google Forms: never ask for IC numbers or bank details there.
 {%- endcomment -%}
 {%- assign L = page.lang | default: "ms" -%}
 {%- assign f = site.data.i18n.form -%}
 {%- assign k_gf = "google_form_" | append: L -%}
-{%- assign gf = site.data.settings[k_gf] | default: site.data.settings.google_form_ms | default: "" | strip -%}
+{%- assign gf = site.data.contribute[k_gf] | default: site.data.contribute.google_form_ms | default: "" | strip -%}
 {%- comment -%} Google needs "embedded=true" to show the form inside a page {%- endcomment -%}
 {%- assign gf_embed = gf -%}
-{%- if gf != "" and gf contains "docs.google.com/forms" -%}
+{%- if gf and gf != "" and gf contains "docs.google.com/forms" -%}
   {%- unless gf contains "embedded=true" -%}
     {%- if gf contains "?" -%}{%- assign gf_embed = gf | append: "&embedded=true" -%}{%- else -%}{%- assign gf_embed = gf | append: "?embedded=true" -%}{%- endif -%}
   {%- endunless -%}
@@ -25,7 +25,7 @@
     <p class="form-intro">{{ f.intro[L] }}</p>
     <p class="form-warn">{{ f.no_sensitive[L] }}</p>
 
-    {%- if gf != "" %}
+    {%- if gf and gf != "" %}
     <div class="gform-wrap">
       <p class="gform-loading">{{ f.loading[L] }}</p>
       <!-- The Google Form loads only when the pop-up opens (data-src) -->

@@ -17,10 +17,10 @@ layout: default
   <div class="container about-intro">
     <div class="reveal">
       <h2 class="section-title">{{ t.who_we_are[L] }}</h2>
-      {%- if s[k_about] != "" -%}<p class="big-p">{{ s[k_about] }}</p>{%- else -%}<p>{% include ph.html label="Latar belakang program / Programme background" %}</p>{%- endif -%}
+      {%- if s[k_about] and s[k_about] != "" -%}<p class="big-p">{{ s[k_about] }}</p>{%- else -%}<p>{% include ph.html label="Latar belakang program / Programme background" %}</p>{%- endif -%}
     </div>
     <div class="logo-orb logo-orb--sm tilt reveal">
-      <img src="{{ s.logo | relative_url }}" alt="Logo Aspirasi Komuniti Unggul" width="900" height="343" loading="lazy">
+      <img src="{{ s.logo | default: '/assets/img/logo-full.webp' | relative_url }}" alt="Logo Aspirasi Komuniti Unggul" width="900" height="343" loading="lazy">
     </div>
   </div>
 </section>
@@ -34,7 +34,7 @@ layout: default
         </div>
         <p class="eyebrow">01</p>
         <h3>{{ t.social_focus[L] }}</h3>
-        {%- if s[k_soc] != "" -%}<p>{{ s[k_soc] }}</p>{%- else -%}<p>{% include ph.html %}</p>{%- endif -%}
+        {%- if s[k_soc] and s[k_soc] != "" -%}<p>{{ s[k_soc] }}</p>{%- else -%}<p>{% include ph.html %}</p>{%- endif -%}
       </article>
       <article class="card glass tilt reveal" style="--d: 1">
         <div class="card-icon" aria-hidden="true">
@@ -42,7 +42,7 @@ layout: default
         </div>
         <p class="eyebrow">02</p>
         <h3>{{ t.economic_focus[L] }}</h3>
-        {%- if s[k_eco] != "" -%}<p>{{ s[k_eco] }}</p>{%- else -%}<p>{% include ph.html %}</p>{%- endif -%}
+        {%- if s[k_eco] and s[k_eco] != "" -%}<p>{{ s[k_eco] }}</p>{%- else -%}<p>{% include ph.html %}</p>{%- endif -%}
       </article>
     </div>
   </div>
@@ -62,7 +62,7 @@ layout: default
         <h3>Kampung Abu</h3>
       </article>
     </div>
-    {%- if s[k_vil] != "" -%}<p class="mt reveal">{{ s[k_vil] }}</p>{%- else -%}<p class="mt">{% include ph.html label="Maklumat kampung / Village information" %}</p>{%- endif -%}
+    {%- if s[k_vil] and s[k_vil] != "" -%}<p class="mt reveal">{{ s[k_vil] }}</p>{%- else -%}<p class="mt">{% include ph.html label="Maklumat kampung / Village information" %}</p>{%- endif -%}
   </div>
 </section>
 

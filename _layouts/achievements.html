@@ -21,10 +21,10 @@ layout: default
           <div class="card-icon" aria-hidden="true">
             <svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="M8.5 14 7 22l5-3 5 3-1.5-8"/></svg>
           </div>
-          {%- if a.year != "" %}<span class="badge badge--year">{{ a.year }}</span>{% endif %}
+          {%- if a.year and a.year != "" %}<span class="badge badge--year">{{ a.year }}</span>{% endif %}
         </div>
-        <h3>{% if a[k_title] != "" %}{{ a[k_title] }}{% else %}{% include ph.html label="Nama anugerah / Award name" %}{% endif %}</h3>
-        {%- if a[k_desc] != "" %}<p class="muted">{{ a[k_desc] }}</p>{% endif %}
+        <h3>{% if a[k_title] and a[k_title] != "" %}{{ a[k_title] }}{% else %}{% include ph.html label="Nama anugerah / Award name" %}{% endif %}</h3>
+        {%- if a[k_desc] and a[k_desc] != "" %}<p class="muted">{{ a[k_desc] }}</p>{% endif %}
       </article>
       {%- endfor -%}
     </div>
@@ -39,7 +39,7 @@ layout: default
       {%- assign cap = g[k_cap] -%}
       <figure class="tilt reveal" style="--d: {{ forloop.index0 | modulo: 3 }}">
         {% include photo.html src=g.image alt=cap %}
-        {%- if g[k_cap] != "" %}<figcaption>{{ g[k_cap] }}</figcaption>{% endif %}
+        {%- if g[k_cap] and g[k_cap] != "" %}<figcaption>{{ g[k_cap] }}</figcaption>{% endif %}
       </figure>
       {%- endfor -%}
     </div>
@@ -49,16 +49,16 @@ layout: default
 <section class="section">
   <div class="container">
     <h2 class="section-title reveal">{{ t.sponsors[L] }}</h2>
-    {%- if s[k_spi] != "" %}<p class="section-sub reveal">{{ s[k_spi] }}</p>{% endif %}
+    {%- if s[k_spi] and s[k_spi] != "" %}<p class="section-sub reveal">{{ s[k_spi] }}</p>{% endif %}
     <div class="sponsors">
       {%- for sp in site.data.sponsors -%}
       <div class="sponsor glass tilt reveal" style="--d: {{ forloop.index0 | modulo: 4 }}">
-        {%- if sp.logo != "" -%}
-          {%- if sp.link != "" %}<a href="{{ sp.link }}" target="_blank" rel="noopener">{% endif -%}
+        {%- if sp.logo and sp.logo != "" -%}
+          {%- if sp.link and sp.link != "" %}<a href="{{ sp.link }}" target="_blank" rel="noopener">{% endif -%}
           <img src="{{ sp.logo | relative_url }}" alt="{{ sp.name | escape }}" loading="lazy">
-          {%- if sp.link != "" %}</a>{% endif -%}
+          {%- if sp.link and sp.link != "" %}</a>{% endif -%}
         {%- else -%}
-          <span class="sponsor-empty">{% if sp.name != "" %}{{ sp.name }}{% else %}LOGO{% endif %}<br><small>[{{ site.data.i18n.ui.placeholder[L] }}]</small></span>
+          <span class="sponsor-empty">{% if sp.name and sp.name != "" %}{{ sp.name }}{% else %}LOGO{% endif %}<br><small>[{{ site.data.i18n.ui.placeholder[L] }}]</small></span>
         {%- endif -%}
       </div>
       {%- endfor -%}

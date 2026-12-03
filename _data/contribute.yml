@@ -1,0 +1,27 @@
+target_amount: ""
+lead_ms: "Sumbangan wang, barangan atau tenaga sukarelawan membantu kami melaksanakan Siri 3."
+lead_en: "Contributions of money, goods or volunteer time help us carry out Series 3."
+benefits_ms:
+  - Paparan logo dalam bahan bercetak
+  - Paparan logo dalam media sosial
+  - Sijil penghargaan program
+  - Cenderamata program
+  - Pengiktirafan penaja dalam sidang media dan akhbar
+benefits_en:
+  - Logo shown on printed materials
+  - Logo shown on social media
+  - Programme certificate of appreciation
+  - Programme souvenir
+  - Sponsor recognition at press conferences and in newspapers
+steps_ms:
+  - Tekan butang Sumbang.
+  - "Isi borang: wang, barangan atau sukarelawan."
+  - Pasukan kami akan menghubungi anda.
+steps_en:
+  - Press the Contribute button.
+  - "Fill in the form: money, goods or volunteering."
+  - Our team will contact you.
+note_ms: Tiada bayaran dibuat di laman ini.
+note_en: No payment is made on this site.
+google_form_ms: ""
+google_form_en: ""

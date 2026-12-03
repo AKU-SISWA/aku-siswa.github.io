@@ -27,7 +27,7 @@ Bahasa Melayu (default) and English, with a language switch. Every editable fiel
 
 ## Contribution form
 - The "Sumbang" buttons (Home and Contribute) open a pop-up that shows the Google Form, with a "open in new tab" fallback link
-- Form links: `google_form_ms` / `google_form_en` in `_data/settings.yml` (editable in Pages CMS); empty = "form opens soon" notice
+- Form links: `google_form_ms` / `google_form_en` in `_data/contribute.yml` (the "Sumbangan" section in Pages CMS, which also holds target amount, benefits and steps); empty = "form opens soon" notice
 - The owner builds the Google Form with: full name (required), organisation (optional), phone (required), e-mail (required), contribution type: money, goods, volunteer (required), amount or details (required), message (optional), and a required consent question
 - Never ask for IC numbers or bank details; no payment is taken on the site
 7. Hubungi / Contact
