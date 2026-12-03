@@ -1,48 +1,37 @@
-# Leadership team (from the programme slides, Sesi 2026/2027).
-# group: "advisor" (Penasihat) or "committee" (Jawatankuasa).
-# photo: add only with the person's permission.
-- name: "Dr. Seri Mastura"
+- name: Dr. Seri Mastura
   group: advisor
-  role_ms: "Penasihat Utama"
-  role_en: "Chief Advisor"
-  photo: ""
-- name: "En. Muhd Amzar"
+  role_ms: Penasihat Utama
+  role_en: Chief Advisor
+- name: En. Muhd Amzar
   group: advisor
-  role_ms: "Pengasas / Penasihat"
-  role_en: "Founder / Advisor"
-  photo: ""
-- name: "Batrisyia Alya"
+  role_ms: Pengasas / Penasihat
+  role_en: Founder / Advisor
+  photo: /assets/img/uploads/IMG_3848.JPG
+- name: Nurul Batrisyia Alya
   group: committee
-  role_ms: "Ketua Pengarah"
-  role_en: "Director"
-  photo: ""
-- name: "Alif Aiman"
+  role_ms: Ketua Pengarah
+  role_en: Director
+- name: Alif Aiman
   group: committee
-  role_ms: "Timbalan Ketua Pengarah"
-  role_en: "Deputy Director"
-  photo: ""
-- name: "Syafiq Akmal"
+  role_ms: Timbalan Ketua Pengarah
+  role_en: Deputy Director
+- name: Syafiq Akmal
   group: committee
-  role_ms: "Timbalan Ketua Pengarah 2"
-  role_en: "Deputy Director 2"
-  photo: ""
-- name: "Amirah Zafeerah"
+  role_ms: Timbalan Ketua Pengarah 2
+  role_en: Deputy Director 2
+- name: Amirah Zafeerah
   group: committee
-  role_ms: "Setiausaha"
-  role_en: "Secretary"
-  photo: ""
-- name: "Nik Amna"
+  role_ms: Setiausaha
+  role_en: Secretary
+- name: Nik Amna
   group: committee
-  role_ms: "Timbalan Setiausaha"
-  role_en: "Deputy Secretary"
-  photo: ""
-- name: "Irdina Hadfina"
+  role_ms: Timbalan Setiausaha
+  role_en: Deputy Secretary
+- name: Irdina Hadfina
   group: committee
-  role_ms: "Bendahari"
-  role_en: "Treasurer"
-  photo: ""
-- name: "Ilhan Rafie"
+  role_ms: Bendahari
+  role_en: Treasurer
+- name: Ilhan Rafie
   group: committee
-  role_ms: "Timbalan Bendahari"
-  role_en: "Deputy Treasurer"
-  photo: ""
+  role_ms: Timbalan Bendahari
+  role_en: Deputy Treasurer
