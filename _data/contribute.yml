@@ -1,6 +1,9 @@
-target_amount: ""
-lead_ms: "Sumbangan wang, barangan atau tenaga sukarelawan membantu kami melaksanakan Siri 3."
-lead_en: "Contributions of money, goods or volunteer time help us carry out Series 3."
+google_form_ms: https://forms.cloud.microsoft/r/gSeU0Vejf9
+google_form_en: https://forms.cloud.microsoft/r/gSeU0Vejf9
+lead_ms: >-
+  Sumbangan wang, barangan atau tenaga sukarelawan membantu kami melaksanakan
+  Siri 3.
+lead_en: Contributions of money, goods or volunteer time help us carry out Series 3.
 benefits_ms:
   - Paparan logo dalam bahan bercetak
   - Paparan logo dalam media sosial
@@ -23,5 +26,3 @@ steps_en:
   - Our team will contact you.
 note_ms: Tiada bayaran dibuat di laman ini.
 note_en: No payment is made on this site.
-google_form_ms: ""
-google_form_en: ""
