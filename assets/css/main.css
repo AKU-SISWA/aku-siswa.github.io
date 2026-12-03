@@ -517,6 +517,7 @@ p { margin: 0 0 1em; }
 .consent input { width: 20px; height: 20px; margin-top: 2px; flex: none; accent-color: var(--cyan-600); }
 abbr[title] { color: #c0392b; text-decoration: none; }
 .hp { position: absolute; left: -9999px; }
+.form-notice { padding: 10px 14px; border-radius: 12px; font-weight: 600; background: #fff1c9; color: #7a5b00; border: 1.5px dashed #d9a400; }
 .form-status { padding: 10px 14px; border-radius: 12px; font-weight: 600; }
 .form-status.is-success { background: #dff5e8; color: #17663a; }
 .form-status.is-error { background: #fde4e1; color: #a12a1c; }

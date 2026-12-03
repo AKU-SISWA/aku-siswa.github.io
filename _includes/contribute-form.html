@@ -16,6 +16,10 @@
       <button type="button" class="dialog-close" data-close-form aria-label="{{ f.close[L] }}">×</button>
     </div>
     <p class="form-intro">{{ f.intro[L] }}</p>
+    {%- if site.web3forms_access_key == "" or site.web3forms_access_key == "YOUR_WEB3FORMS_ACCESS_KEY" %}
+    <!-- Shown only while the Web3Forms key is missing -->
+    <p class="form-notice">{{ f.not_active[L] }}</p>
+    {%- endif %}
     <p class="form-warn">{{ f.no_sensitive[L] }}</p>
 
     <!-- Web3Forms settings (hidden) -->
