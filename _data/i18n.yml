@@ -1,0 +1,199 @@
+# Fixed interface words, in Bahasa Melayu (ms) and English (en).
+# Content that changes often lives in the other _data files.
+
+nav:
+  - ref: home
+    ms: Utama
+    en: Home
+  - ref: about
+    ms: Tentang Kami
+    en: About
+  - ref: projects
+    ms: Projek
+    en: Projects
+  - ref: timeline
+    ms: Garis Masa
+    en: Timeline
+  - ref: achievements
+    ms: Pencapaian
+    en: Achievements
+  - ref: contribute
+    ms: Sumbangan
+    en: Contribute
+  - ref: contact
+    ms: Hubungi
+    en: Contact
+
+ui:
+  slogan:
+    ms: "Mahasiswa Tanam Harapan, Masyarakat Tuai Perubahan"
+    en: "Mahasiswa Tanam Harapan, Masyarakat Tuai Perubahan"
+  slogan_note:
+    ms: ""
+    en: "(Students plant hope, the community reaps change)"
+  donate_btn:
+    ms: Sumbang
+    en: Contribute
+  menu:
+    ms: Menu
+    en: Menu
+  placeholder:
+    ms: "Akan dikemas kini"
+    en: "To be updated"
+  photo_soon:
+    ms: "Foto akan datang"
+    en: "Photo coming soon"
+  learn_more:
+    ms: "Lihat projek kami"
+    en: "See our projects"
+  planned:
+    ms: "Dirancang"
+    en: "Planned"
+  done:
+    ms: "Selesai"
+    en: "Completed"
+  footer_rights:
+    ms: "Hak cipta terpelihara."
+    en: "All rights reserved."
+
+sections:
+  our_projects:
+    ms: "Projek Kami"
+    en: "Our Projects"
+  support_us:
+    ms: "Sokong AKU-SISWA 3.0"
+    en: "Support AKU-SISWA 3.0"
+  support_us_text:
+    ms: "Sumbangan wang, barangan atau tenaga sukarelawan membantu kami melaksanakan Siri 3."
+    en: "Contributions of money, goods or volunteer time help us carry out Series 3."
+  who_we_are:
+    ms: "Siapa Kami"
+    en: "Who We Are"
+  social_focus:
+    ms: "Fokus Sosial"
+    en: "Social Focus"
+  economic_focus:
+    ms: "Fokus Ekonomi"
+    en: "Economic Focus"
+  communities:
+    ms: "Komuniti Kami"
+    en: "Our Communities"
+  location:
+    ms: "Cameron Highlands, Pahang"
+    en: "Cameron Highlands, Pahang"
+  team:
+    ms: "Barisan Kepimpinan"
+    en: "Leadership Team"
+  projects_lead:
+    ms: "Projek-projek yang dirancang dan dilaksanakan bersama komuniti."
+    en: "Projects planned and carried out together with the community."
+  timeline_lead:
+    ms: "Perjalanan AKU-SISWA dari Siri 1 hingga Siri 3."
+    en: "The AKU-SISWA journey from Series 1 to Series 3."
+  care_packs:
+    ms: "Pek penjagaan dirancang untuk Siri 3"
+    en: "Care packs planned for Series 3"
+  awards:
+    ms: "Anugerah"
+    en: "Awards"
+  gallery:
+    ms: "Galeri"
+    en: "Gallery"
+  sponsors:
+    ms: "Penaja"
+    en: "Sponsors"
+  target:
+    ms: "Sasaran Dana"
+    en: "Funding Target"
+  benefits:
+    ms: "Manfaat untuk Penaja"
+    en: "Benefits for Sponsors"
+  how_to:
+    ms: "Cara Menyumbang"
+    en: "How to Contribute"
+  how_to_text:
+    ms: "Tekan butang Sumbang dan isi borang. Pasukan kami akan menghubungi anda untuk langkah seterusnya. Tiada bayaran dibuat di laman ini."
+    en: "Press the Contribute button and fill in the form. Our team will contact you about the next steps. No payment is made on this site."
+  contact_lead:
+    ms: "Ada soalan? Hubungi kami."
+    en: "Have a question? Get in touch."
+  email:
+    ms: "E-mel"
+    en: "E-mail"
+  phone:
+    ms: "Telefon"
+    en: "Phone"
+  address:
+    ms: "Alamat"
+    en: "Address"
+  social:
+    ms: "Media Sosial"
+    en: "Social Media"
+
+form:
+  title:
+    ms: "Borang Sumbangan"
+    en: "Contribution Form"
+  intro:
+    ms: "Isi borang ini dan pasukan kami akan menghubungi anda. Tiada bayaran dibuat di laman ini."
+    en: "Fill in this form and our team will contact you. No payment is made on this site."
+  name:
+    ms: "Nama penuh"
+    en: "Full name"
+  org:
+    ms: "Organisasi (pilihan)"
+    en: "Organisation (optional)"
+  phone:
+    ms: "Nombor telefon"
+    en: "Phone number"
+  email:
+    ms: "E-mel"
+    en: "E-mail"
+  type:
+    ms: "Jenis sumbangan"
+    en: "Contribution type"
+  type_money:
+    ms: "Wang"
+    en: "Money"
+  type_goods:
+    ms: "Barangan"
+    en: "Goods"
+  type_volunteer:
+    ms: "Sukarelawan"
+    en: "Volunteer"
+  details:
+    ms: "Jumlah atau butiran"
+    en: "Amount or details"
+  details_hint:
+    ms: "Contoh: jumlah anggaran, jenis barangan, atau masa anda boleh menyertai"
+    en: "E.g. estimated amount, type of goods, or when you can join"
+  message:
+    ms: "Mesej (pilihan)"
+    en: "Message (optional)"
+  consent:
+    ms: "Saya bersetuju maklumat ini digunakan untuk menghubungi saya tentang sumbangan saya, dan dihantar melalui perkhidmatan Web3Forms."
+    en: "I agree that this information is used to contact me about my contribution, and is sent through the Web3Forms service."
+  required:
+    ms: "Wajib diisi"
+    en: "Required"
+  no_sensitive:
+    ms: "Jangan masukkan nombor kad pengenalan atau butiran bank."
+    en: "Do not enter IC numbers or bank details."
+  submit:
+    ms: "Hantar"
+    en: "Send"
+  sending:
+    ms: "Menghantar..."
+    en: "Sending..."
+  close:
+    ms: "Tutup"
+    en: "Close"
+  success:
+    ms: "Terima kasih! Borang anda telah dihantar. Kami akan menghubungi anda tidak lama lagi."
+    en: "Thank you! Your form has been sent. We will contact you soon."
+  error:
+    ms: "Maaf, borang tidak dapat dihantar. Sila cuba lagi sebentar nanti."
+    en: "Sorry, the form could not be sent. Please try again later."
+  not_active:
+    ms: "Borang ini belum aktif (kunci Web3Forms belum dimasukkan). Tiada data dihantar."
+    en: "This form is not active yet (Web3Forms key not added). No data was sent."

@@ -1,0 +1,6 @@
+{%- comment -%}
+  Placeholder box. Shows "Akan dikemas kini / To be updated".
+  Optional: include.label adds what is missing, e.g. "Jumlah sasaran".
+{%- endcomment -%}
+{%- assign L = page.lang | default: "ms" -%}
+<span class="ph">[{{ site.data.i18n.ui.placeholder[L] }}{% if include.label %}: {{ include.label }}{% endif %}]</span>

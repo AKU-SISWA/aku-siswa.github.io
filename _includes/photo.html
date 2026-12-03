@@ -1,0 +1,13 @@
+{%- comment -%}
+  Shows a photo, or a grey "Photo coming soon" box when no photo is set.
+  include.src = image path, include.alt = description
+{%- endcomment -%}
+{%- assign L = page.lang | default: "ms" -%}
+{%- if include.src and include.src != "" -%}
+<img class="photo {{ include.class }}" src="{{ include.src | relative_url }}" alt="{{ include.alt | escape }}" loading="lazy">
+{%- else -%}
+<div class="photo photo--empty {{ include.class }}" role="img" aria-label="{{ site.data.i18n.ui.photo_soon[L] }}">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4z M4 16l5-5 4 4 3-3 4 4" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="15" cy="9" r="1.6" fill="currentColor"/></svg>
+  <span>{{ site.data.i18n.ui.photo_soon[L] }}</span>
+</div>
+{%- endif -%}

@@ -1,0 +1,38 @@
+# General settings edited in Pages CMS.
+# Leave a field empty ("") to show the "To be updated" placeholder on the site.
+
+# Target amount (e.g. "RM 50,000"). PLACEHOLDER until confirmed.
+target_amount: ""
+
+# Number of Siri 3 care packs (planned). PLACEHOLDER until confirmed.
+siri3_care_packs: ""
+
+# Home page short introduction
+intro_ms: ""
+intro_en: ""
+
+# About page
+about_ms: ""
+about_en: ""
+social_focus_ms: ""
+social_focus_en: ""
+economic_focus_ms: ""
+economic_focus_en: ""
+villages_ms: ""
+villages_en: ""
+
+# Sponsor benefits (one per line)
+sponsor_benefits_ms: []
+sponsor_benefits_en: []
+
+# Contact details to publish. PLACEHOLDER until provided.
+contact_email: ""
+contact_phone: ""
+contact_address_ms: ""
+contact_address_en: ""
+instagram: ""
+facebook: ""
+tiktok: ""
+
+# Logo image path (e.g. /assets/img/uploads/logo.png). Empty = placeholder logo.
+logo: ""

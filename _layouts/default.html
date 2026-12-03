@@ -1,0 +1,28 @@
+{%- assign L = page.lang | default: "ms" -%}
+{%- assign nav_item = site.data.i18n.nav | where: "ref", page.ref | first -%}
+<!doctype html>
+<html lang="{% if L == 'ms' %}ms{% else %}en{% endif %}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.ref != "home" and nav_item %}{{ nav_item[L] }} · {% endif %}AKU-SISWA 3.0</title>
+  <meta name="description" content="{{ site.full_name }} – {{ site.organiser }}. {{ site.data.i18n.ui.slogan[L] }}">
+  {%- assign twin_lang = "en" -%}{%- if L == "en" -%}{%- assign twin_lang = "ms" -%}{%- endif -%}
+  {%- assign twin = site.pages | where: "ref", page.ref | where: "lang", twin_lang | first -%}
+  {%- if twin %}
+  <link rel="alternate" hreflang="{{ twin_lang }}" href="{{ twin.url | relative_url }}">
+  {%- endif %}
+  <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+</head>
+<body>
+  <a class="skip-link" href="#main">{% if L == "ms" %}Langkau ke kandungan{% else %}Skip to content{% endif %}</a>
+  {% include header.html %}
+  <main id="main">
+    {{ content }}
+  </main>
+  {% include footer.html %}
+  {% include contribute-form.html %}
+  <script src="{{ '/assets/js/main.js' | relative_url }}" defer></script>
+</body>
+</html>

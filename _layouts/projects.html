@@ -1,0 +1,28 @@
+---
+layout: default
+---
+{%- assign L = page.lang | default: "ms" -%}
+{%- assign t = site.data.i18n.sections -%}
+{%- assign k_title = "title_" | append: L -%}
+{%- assign k_sum = "summary_" | append: L -%}
+
+{%- assign lead = t.projects_lead[L] -%}
+{% include page-head.html lead=lead %}
+
+<section class="section">
+  <div class="container">
+    <div class="grid grid--2">
+      {%- for p in site.data.projects -%}
+      {%- assign ptitle = p[k_title] -%}
+      <article class="card project" id="projek-{{ forloop.index }}">
+        {% include photo.html src=p.image alt=ptitle %}
+        <div class="card-body">
+          <p class="card-num">{{ forloop.index | prepend: "0" | slice: -2, 2 }}</p>
+          <h2 class="card-title">{{ p[k_title] }}</h2>
+          {%- if p[k_sum] != "" -%}<p>{{ p[k_sum] }}</p>{%- else -%}<p>{% include ph.html label="Penerangan projek / Project description" %}</p>{%- endif -%}
+        </div>
+      </article>
+      {%- endfor -%}
+    </div>
+  </div>
+</section>

@@ -1,0 +1,37 @@
+{%- assign L = page.lang | default: "ms" -%}
+{%- if L == "ms" -%}{%- assign other = "en" -%}{%- else -%}{%- assign other = "ms" -%}{%- endif -%}
+{%- assign home = site.pages | where: "ref", "home" | where: "lang", L | first -%}
+{%- assign twin = site.pages | where: "ref", page.ref | where: "lang", other | first -%}
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="{{ home.url | relative_url }}">
+      {%- if site.data.settings.logo != "" -%}
+      <img class="brand-logo" src="{{ site.data.settings.logo | relative_url }}" alt="Logo AKU-SISWA">
+      {%- else -%}
+      <span class="brand-logo brand-logo--empty" title="Logo">LOGO</span>
+      {%- endif -%}
+      <span class="brand-name">AKU-SISWA <b>3.0</b></span>
+    </a>
+
+    <div class="header-actions">
+      {%- if twin -%}
+      <a class="lang-switch" href="{{ twin.url | relative_url }}" hreflang="{{ other }}" lang="{{ other }}">
+        <span {% if L == "ms" %}class="on"{% endif %}>BM</span> | <span {% if L == "en" %}class="on"{% endif %}>EN</span>
+      </a>
+      {%- endif -%}
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="menu-icon" aria-hidden="true"></span>
+        <span class="sr-only">{{ site.data.i18n.ui.menu[L] }}</span>
+      </button>
+    </div>
+
+    <nav id="site-nav" class="site-nav" aria-label="Menu">
+      <ul>
+        {%- for item in site.data.i18n.nav -%}
+        {%- assign target = site.pages | where: "ref", item.ref | where: "lang", L | first -%}
+        <li><a href="{{ target.url | relative_url }}" {% if page.ref == item.ref %}aria-current="page"{% endif %}>{{ item[L] }}</a></li>
+        {%- endfor -%}
+      </ul>
+    </nav>
+  </div>
+</header>

@@ -1,0 +1,81 @@
+{%- comment -%}
+  Contribution pop-up form. Sends to e-mail through Web3Forms (https://web3forms.com).
+  Never add fields for IC numbers or bank details. No payment happens here.
+{%- endcomment -%}
+{%- assign L = page.lang | default: "ms" -%}
+{%- assign f = site.data.i18n.form -%}
+<dialog id="contribute-dialog" class="dialog" aria-labelledby="contribute-title">
+  <form id="contribute-form" class="form" novalidate
+        data-key="{{ site.web3forms_access_key }}"
+        data-msg-sending="{{ f.sending[L] }}"
+        data-msg-success="{{ f.success[L] }}"
+        data-msg-error="{{ f.error[L] }}"
+        data-msg-inactive="{{ f.not_active[L] }}">
+    <div class="dialog-head">
+      <h2 id="contribute-title">{{ f.title[L] }}</h2>
+      <button type="button" class="dialog-close" data-close-form aria-label="{{ f.close[L] }}">×</button>
+    </div>
+    <p class="form-intro">{{ f.intro[L] }}</p>
+    <p class="form-warn">{{ f.no_sensitive[L] }}</p>
+
+    <!-- Web3Forms settings (hidden) -->
+    <input type="hidden" name="access_key" value="{{ site.web3forms_access_key }}">
+    <input type="hidden" name="subject" value="Sumbangan baharu / New contribution – AKU-SISWA 3.0">
+    <input type="hidden" name="from_name" value="Laman AKU-SISWA 3.0">
+    <input type="hidden" name="language" value="{{ L }}">
+    <!-- Spam trap: people never see or tick this; bots do -->
+    <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+    <label class="field">
+      <span>{{ f.name[L] }} <abbr title="{{ f.required[L] }}">*</abbr></span>
+      <input type="text" name="name" required autocomplete="name" maxlength="120">
+    </label>
+
+    <label class="field">
+      <span>{{ f.org[L] }}</span>
+      <input type="text" name="organisation" autocomplete="organization" maxlength="160">
+    </label>
+
+    <div class="field-row">
+      <label class="field">
+        <span>{{ f.phone[L] }} <abbr title="{{ f.required[L] }}">*</abbr></span>
+        <input type="tel" name="phone" required autocomplete="tel" inputmode="tel" pattern="[0-9 +\(\)\-]{7,20}" maxlength="20">
+      </label>
+      <label class="field">
+        <span>{{ f.email[L] }} <abbr title="{{ f.required[L] }}">*</abbr></span>
+        <input type="email" name="email" required autocomplete="email" maxlength="160">
+      </label>
+    </div>
+
+    <fieldset class="field">
+      <legend>{{ f.type[L] }} <abbr title="{{ f.required[L] }}">*</abbr></legend>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="contribution_type" value="Wang / Money" required> {{ f.type_money[L] }}</label>
+        <label class="choice"><input type="radio" name="contribution_type" value="Barangan / Goods"> {{ f.type_goods[L] }}</label>
+        <label class="choice"><input type="radio" name="contribution_type" value="Sukarelawan / Volunteer"> {{ f.type_volunteer[L] }}</label>
+      </div>
+    </fieldset>
+
+    <label class="field">
+      <span>{{ f.details[L] }} <abbr title="{{ f.required[L] }}">*</abbr></span>
+      <input type="text" name="amount_or_details" required maxlength="300" placeholder="{{ f.details_hint[L] }}">
+    </label>
+
+    <label class="field">
+      <span>{{ f.message[L] }}</span>
+      <textarea name="message" rows="3" maxlength="1500"></textarea>
+    </label>
+
+    <label class="consent">
+      <input type="checkbox" name="consent" value="Ya / Yes" required>
+      <span>{{ f.consent[L] }} <abbr title="{{ f.required[L] }}">*</abbr></span>
+    </label>
+
+    <p class="form-status" role="status" aria-live="polite" hidden></p>
+
+    <div class="form-actions">
+      <button type="submit" class="btn btn--donate">{{ f.submit[L] }}</button>
+      <button type="button" class="btn btn--ghost" data-close-form>{{ f.close[L] }}</button>
+    </div>
+  </form>
+</dialog>

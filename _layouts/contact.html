@@ -1,0 +1,41 @@
+---
+layout: default
+---
+{%- assign L = page.lang | default: "ms" -%}
+{%- assign s = site.data.settings -%}
+{%- assign t = site.data.i18n.sections -%}
+{%- assign k_addr = "contact_address_" | append: L -%}
+
+{%- assign lead = t.contact_lead[L] -%}
+{% include page-head.html lead=lead %}
+
+<section class="section">
+  <div class="container grid grid--3">
+    <article class="card contact">
+      <h2 class="card-title">{{ t.email[L] }}</h2>
+      <p>{% if s.contact_email != "" %}<a href="mailto:{{ s.contact_email }}">{{ s.contact_email }}</a>{% else %}{% include ph.html %}{% endif %}</p>
+    </article>
+    <article class="card contact">
+      <h2 class="card-title">{{ t.phone[L] }}</h2>
+      <p>{% if s.contact_phone != "" %}<a href="tel:{{ s.contact_phone | remove: ' ' }}">{{ s.contact_phone }}</a>{% else %}{% include ph.html %}{% endif %}</p>
+    </article>
+    <article class="card contact">
+      <h2 class="card-title">{{ t.address[L] }}</h2>
+      <p>{% if s[k_addr] != "" %}{{ s[k_addr] }}{% else %}{% include ph.html %}{% endif %}</p>
+    </article>
+  </div>
+  <div class="container">
+    <article class="card contact mt">
+      <h2 class="card-title">{{ t.social[L] }}</h2>
+      {%- if s.instagram != "" or s.facebook != "" or s.tiktok != "" -%}
+      <ul class="social">
+        {%- if s.instagram != "" %}<li><a href="{{ s.instagram }}" target="_blank" rel="noopener">Instagram</a></li>{% endif -%}
+        {%- if s.facebook != "" %}<li><a href="{{ s.facebook }}" target="_blank" rel="noopener">Facebook</a></li>{% endif -%}
+        {%- if s.tiktok != "" %}<li><a href="{{ s.tiktok }}" target="_blank" rel="noopener">TikTok</a></li>{% endif -%}
+      </ul>
+      {%- else -%}
+      <p>{% include ph.html %}</p>
+      {%- endif -%}
+    </article>
+  </div>
+</section>

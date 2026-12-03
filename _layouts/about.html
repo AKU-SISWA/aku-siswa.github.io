@@ -1,0 +1,74 @@
+---
+layout: default
+---
+{%- assign L = page.lang | default: "ms" -%}
+{%- assign s = site.data.settings -%}
+{%- assign t = site.data.i18n.sections -%}
+{%- assign k_about = "about_" | append: L -%}
+{%- assign k_soc = "social_focus_" | append: L -%}
+{%- assign k_eco = "economic_focus_" | append: L -%}
+{%- assign k_vil = "villages_" | append: L -%}
+{%- assign k_role = "role_" | append: L -%}
+
+{% include page-head.html %}
+
+<section class="section">
+  <div class="container narrow">
+    <h2 class="section-title">{{ t.who_we_are[L] }}</h2>
+    {%- if s[k_about] != "" -%}<p>{{ s[k_about] }}</p>{%- else -%}<p>{% include ph.html label="Latar belakang program / Programme background" %}</p>{%- endif -%}
+  </div>
+</section>
+
+<section class="section section--tint">
+  <div class="container">
+    <div class="grid grid--2">
+      <article class="card card--focus">
+        <div class="card-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><circle cx="8" cy="8" r="3"/><circle cx="16" cy="8" r="3"/><path d="M2 20c0-3.3 2.7-6 6-6s6 2.7 6 6M10 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/></svg>
+        </div>
+        <h3>{{ t.social_focus[L] }}</h3>
+        {%- if s[k_soc] != "" -%}<p>{{ s[k_soc] }}</p>{%- else -%}<p>{% include ph.html %}</p>{%- endif -%}
+      </article>
+      <article class="card card--focus">
+        <div class="card-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M3 20h18M6 16v-5M11 16V8M16 16v-7M21 4l-6 5-4-3-8 6"/></svg>
+        </div>
+        <h3>{{ t.economic_focus[L] }}</h3>
+        {%- if s[k_eco] != "" -%}<p>{{ s[k_eco] }}</p>{%- else -%}<p>{% include ph.html %}</p>{%- endif -%}
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">{{ t.communities[L] }}</h2>
+    <p class="section-sub">{{ t.location[L] }}</p>
+    <div class="grid grid--2">
+      <article class="card place">
+        {% include photo.html src="" alt="Kg. Senangkar" %}
+        <h3>Kg. Senangkar</h3>
+      </article>
+      <article class="card place">
+        {% include photo.html src="" alt="Kg. Abu" %}
+        <h3>Kg. Abu</h3>
+      </article>
+    </div>
+    {%- if s[k_vil] != "" -%}<p class="mt">{{ s[k_vil] }}</p>{%- else -%}<p class="mt">{% include ph.html label="Maklumat kampung / Village information" %}</p>{%- endif -%}
+  </div>
+</section>
+
+<section class="section section--tint">
+  <div class="container">
+    <h2 class="section-title">{{ t.team[L] }}</h2>
+    <div class="grid grid--4">
+      {%- for m in site.data.team -%}
+      <article class="card person">
+        {% include photo.html src=m.photo alt=m.name class="photo--round" %}
+        <h3>{% if m.name != "" %}{{ m.name }}{% else %}{% include ph.html %}{% endif %}</h3>
+        <p class="muted">{% if m[k_role] != "" %}{{ m[k_role] }}{% else %}{% include ph.html label="Jawatan / Role" %}{% endif %}</p>
+      </article>
+      {%- endfor -%}
+    </div>
+  </div>
+</section>

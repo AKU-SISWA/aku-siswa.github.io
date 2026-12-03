@@ -1,0 +1,55 @@
+---
+layout: default
+---
+{%- assign L = page.lang | default: "ms" -%}
+{%- assign s = site.data.settings -%}
+{%- assign t = site.data.i18n.sections -%}
+{%- assign k_intro = "intro_" | append: L -%}
+{%- assign k_title = "title_" | append: L -%}
+{%- assign projects_page = site.pages | where: "ref", "projects" | where: "lang", L | first -%}
+
+<section class="hero">
+  <div class="container hero-inner">
+    {%- if s.logo != "" -%}
+    <img class="hero-logo" src="{{ s.logo | relative_url }}" alt="Logo AKU-SISWA 3.0">
+    {%- else -%}
+    <div class="hero-logo hero-logo--empty">LOGO<br><small>[{{ site.data.i18n.ui.placeholder[L] }}]</small></div>
+    {%- endif -%}
+    <p class="hero-kicker">{{ site.organiser }}</p>
+    <h1 class="hero-title">AKU-SISWA 3.0</h1>
+    <p class="hero-sub">{{ site.full_name }}</p>
+    <p class="hero-slogan">“{{ site.data.i18n.ui.slogan[L] }}”</p>
+    {%- if site.data.i18n.ui.slogan_note[L] != "" %}<p class="hero-note">{{ site.data.i18n.ui.slogan_note[L] }}</p>{% endif %}
+    <div class="hero-intro">
+      {%- if s[k_intro] != "" -%}<p>{{ s[k_intro] }}</p>{%- else -%}<p>{% include ph.html label="Pengenalan ringkas / Short intro" %}</p>{%- endif -%}
+    </div>
+    <div class="hero-actions">
+      {% include donate-button.html class="btn--lg" %}
+      <a class="btn btn--light" href="{{ projects_page.url | relative_url }}">{{ site.data.i18n.ui.learn_more[L] }}</a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">{{ t.our_projects[L] }}</h2>
+    <div class="grid grid--4">
+      {%- for p in site.data.projects -%}
+      <a class="mini-card" href="{{ projects_page.url | relative_url }}#projek-{{ forloop.index }}">
+        <span class="mini-num">{{ forloop.index }}</span>
+        <span>{{ p[k_title] }}</span>
+      </a>
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="container cta-inner">
+    <div>
+      <h2>{{ t.support_us[L] }}</h2>
+      <p>{{ t.support_us_text[L] }}</p>
+    </div>
+    {% include donate-button.html class="btn--lg" %}
+  </div>
+</section>

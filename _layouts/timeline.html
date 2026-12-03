@@ -1,0 +1,50 @@
+---
+layout: default
+---
+{%- assign L = page.lang | default: "ms" -%}
+{%- assign t = site.data.i18n.sections -%}
+{%- assign ui = site.data.i18n.ui -%}
+{%- assign k_title = "title_" | append: L -%}
+{%- assign k_date = "date_" | append: L -%}
+{%- assign k_sum = "summary_" | append: L -%}
+{%- assign k_name = "name_" | append: L -%}
+
+{%- assign lead = t.timeline_lead[L] -%}
+{% include page-head.html lead=lead %}
+
+<section class="section">
+  <div class="container narrow">
+    <ol class="timeline">
+      {%- for e in site.data.timeline -%}
+      <li class="tl-item tl-item--{{ e.status }}">
+        <div class="tl-dot" aria-hidden="true"></div>
+        <div class="tl-card">
+          <div class="tl-head">
+            <h2>{{ e[k_title] }}</h2>
+            <span class="badge badge--{{ e.status }}">{% if e.status == "planned" %}{{ ui.planned[L] }}{% else %}{{ ui.done[L] }}{% endif %}</span>
+          </div>
+          <p class="tl-date">{% if e[k_date] != "" %}{{ e[k_date] }}{% else %}{% include ph.html label="Tarikh / Date" %}{% endif %}</p>
+          {%- if e[k_sum] != "" -%}<p>{{ e[k_sum] }}</p>{%- else -%}<p>{% include ph.html label="Ringkasan / Summary" %}</p>{%- endif -%}
+
+          {%- if e.show_care_packs %}
+          <p class="tl-extra"><strong>{{ t.care_packs[L] }}:</strong>
+            {% if site.data.settings.siri3_care_packs != "" %}{{ site.data.settings.siri3_care_packs }}{% else %}{% include ph.html %}{% endif %}</p>
+          {%- endif %}
+
+          {%- if e.phases and e.phases.size > 0 %}
+          <ol class="phases">
+            {%- for ph in e.phases -%}
+            <li class="phase">
+              <span class="phase-num">{{ forloop.index }}</span>
+              <span class="phase-name">{{ ph[k_name] }}</span>
+              <span class="phase-date">{{ ph[k_date] }}</span>
+            </li>
+            {%- endfor -%}
+          </ol>
+          {%- endif %}
+        </div>
+      </li>
+      {%- endfor -%}
+    </ol>
+  </div>
+</section>

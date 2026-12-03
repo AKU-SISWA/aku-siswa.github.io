@@ -1,0 +1,34 @@
+# ------------------------------------------------------------
+# Main site settings (tetapan utama laman)
+# ------------------------------------------------------------
+title: "AKU-SISWA 3.0"
+full_name: "Aspirasi Komuniti Unggul 3.0"
+organiser: "Kolej Ibrahim Yaakub, UKM"
+
+# Leave baseurl empty for now. When GitHub Pages is turned on for a
+# project site, it becomes "/aku-siswa" (the repository name).
+baseurl: ""
+url: ""
+
+# Web3Forms access key for the contribution form.
+# PLACEHOLDER: replace with the real key when it is provided.
+# While this placeholder is here, the form shows "not active yet".
+web3forms_access_key: "YOUR_WEB3FORMS_ACCESS_KEY"
+
+# Default language is Bahasa Melayu
+defaults:
+  - scope:
+      path: ""
+    values:
+      lang: ms
+
+markdown: kramdown
+
+exclude:
+  - CLAUDE.md
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .pages.yml
+  - "*.pdf"

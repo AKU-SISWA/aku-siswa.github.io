@@ -1,0 +1,62 @@
+---
+layout: default
+---
+{%- assign L = page.lang | default: "ms" -%}
+{%- assign t = site.data.i18n.sections -%}
+{%- assign k_title = "title_" | append: L -%}
+{%- assign k_desc = "description_" | append: L -%}
+{%- assign k_cap = "caption_" | append: L -%}
+
+{% include page-head.html %}
+
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">{{ t.awards[L] }}</h2>
+    <div class="grid grid--3">
+      {%- for a in site.data.awards -%}
+      <article class="card award">
+        <div class="card-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="M8.5 14 7 22l5-3 5 3-1.5-8"/></svg>
+        </div>
+        <h3>{% if a[k_title] != "" %}{{ a[k_title] }}{% else %}{% include ph.html label="Nama anugerah / Award name" %}{% endif %}</h3>
+        {%- if a.year != "" %}<p class="muted">{{ a.year }}</p>{% endif %}
+        {%- if a[k_desc] != "" %}<p>{{ a[k_desc] }}</p>{% endif %}
+      </article>
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+
+<section class="section section--tint">
+  <div class="container">
+    <h2 class="section-title">{{ t.gallery[L] }}</h2>
+    <div class="grid grid--3 gallery">
+      {%- for g in site.data.gallery -%}
+      {%- assign cap = g[k_cap] -%}
+      <figure>
+        {% include photo.html src=g.image alt=cap %}
+        {%- if g[k_cap] != "" %}<figcaption>{{ g[k_cap] }}</figcaption>{% endif %}
+      </figure>
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">{{ t.sponsors[L] }}</h2>
+    <div class="sponsors">
+      {%- for sp in site.data.sponsors -%}
+      <div class="sponsor">
+        {%- if sp.logo != "" -%}
+          {%- if sp.link != "" %}<a href="{{ sp.link }}" target="_blank" rel="noopener">{% endif -%}
+          <img src="{{ sp.logo | relative_url }}" alt="{{ sp.name | escape }}">
+          {%- if sp.link != "" %}</a>{% endif -%}
+        {%- else -%}
+          <span class="sponsor-empty">{% if sp.name != "" %}{{ sp.name }}{% else %}LOGO{% endif %}<br><small>[{{ site.data.i18n.ui.placeholder[L] }}]</small></span>
+        {%- endif -%}
+      </div>
+      {%- endfor -%}
+    </div>
+  </div>
+</section>

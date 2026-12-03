@@ -1,0 +1,121 @@
+# Pages CMS configuration (https://pagescms.org)
+# This tells the editor which files can be edited and shows friendly forms.
+# Every text has a BM (Bahasa Melayu) and an EN (English) box.
+
+media:
+  input: assets/img/uploads
+  output: /assets/img/uploads
+
+content:
+  - name: settings
+    label: "Tetapan Umum / General Settings"
+    type: file
+    path: _data/settings.yml
+    fields:
+      - { name: target_amount, label: "Jumlah sasaran / Target amount (cth. RM 50,000) – kosongkan jika belum sah", type: string }
+      - { name: siri3_care_packs, label: "Bilangan pek penjagaan Siri 3 / Siri 3 care packs – kosongkan jika belum sah", type: string }
+      - { name: logo, label: "Logo", type: image }
+      - { name: intro_ms, label: "Pengenalan ringkas (BM)", type: text }
+      - { name: intro_en, label: "Short intro (EN)", type: text }
+      - { name: about_ms, label: "Tentang kami (BM)", type: text }
+      - { name: about_en, label: "About us (EN)", type: text }
+      - { name: social_focus_ms, label: "Fokus sosial (BM)", type: text }
+      - { name: social_focus_en, label: "Social focus (EN)", type: text }
+      - { name: economic_focus_ms, label: "Fokus ekonomi (BM)", type: text }
+      - { name: economic_focus_en, label: "Economic focus (EN)", type: text }
+      - { name: villages_ms, label: "Kg. Senangkar & Kg. Abu (BM)", type: text }
+      - { name: villages_en, label: "Kg. Senangkar & Kg. Abu (EN)", type: text }
+      - { name: sponsor_benefits_ms, label: "Manfaat penaja (BM)", type: string, list: true }
+      - { name: sponsor_benefits_en, label: "Sponsor benefits (EN)", type: string, list: true }
+      - { name: contact_email, label: "E-mel untuk dihubungi / Contact e-mail", type: string }
+      - { name: contact_phone, label: "Telefon / Phone", type: string }
+      - { name: contact_address_ms, label: "Alamat (BM)", type: text }
+      - { name: contact_address_en, label: "Address (EN)", type: text }
+      - { name: instagram, label: "Pautan Instagram / Instagram link", type: string }
+      - { name: facebook, label: "Pautan Facebook / Facebook link", type: string }
+      - { name: tiktok, label: "Pautan TikTok / TikTok link", type: string }
+
+  - name: projects
+    label: "Projek / Projects"
+    type: file
+    path: _data/projects.yml
+    list: true
+    fields:
+      - { name: title_ms, label: "Nama projek (BM)", type: string, required: true }
+      - { name: title_en, label: "Project name (EN)", type: string, required: true }
+      - { name: summary_ms, label: "Penerangan (BM)", type: text }
+      - { name: summary_en, label: "Description (EN)", type: text }
+      - { name: image, label: "Gambar / Photo", type: image }
+
+  - name: timeline
+    label: "Garis Masa / Timeline"
+    type: file
+    path: _data/timeline.yml
+    list: true
+    fields:
+      - { name: title_ms, label: "Tajuk (BM) cth. Siri 1", type: string, required: true }
+      - { name: title_en, label: "Title (EN) e.g. Series 1", type: string, required: true }
+      - { name: date_ms, label: "Tarikh (BM)", type: string }
+      - { name: date_en, label: "Date (EN)", type: string }
+      - name: status
+        label: "Status"
+        type: select
+        options:
+          values:
+            - { value: done, label: "Selesai / Completed" }
+            - { value: planned, label: "Dirancang / Planned" }
+      - { name: show_care_packs, label: "Tunjuk bilangan pek penjagaan / Show care pack number", type: boolean }
+      - { name: summary_ms, label: "Ringkasan (BM)", type: text }
+      - { name: summary_en, label: "Summary (EN)", type: text }
+      - name: phases
+        label: "Fasa / Phases"
+        type: object
+        list: true
+        fields:
+          - { name: name_ms, label: "Nama fasa (BM)", type: string }
+          - { name: name_en, label: "Phase name (EN)", type: string }
+          - { name: date_ms, label: "Tarikh (BM)", type: string }
+          - { name: date_en, label: "Date (EN)", type: string }
+
+  - name: team
+    label: "Barisan Kepimpinan / Leadership Team"
+    type: file
+    path: _data/team.yml
+    list: true
+    fields:
+      - { name: name, label: "Nama / Name", type: string }
+      - { name: role_ms, label: "Jawatan (BM)", type: string }
+      - { name: role_en, label: "Role (EN)", type: string }
+      - { name: photo, label: "Foto / Photo (dengan kebenaran / with permission)", type: image }
+
+  - name: awards
+    label: "Anugerah / Awards"
+    type: file
+    path: _data/awards.yml
+    list: true
+    fields:
+      - { name: title_ms, label: "Nama anugerah (BM)", type: string }
+      - { name: title_en, label: "Award name (EN)", type: string }
+      - { name: year, label: "Tahun / Year", type: string }
+      - { name: description_ms, label: "Penerangan (BM)", type: text }
+      - { name: description_en, label: "Description (EN)", type: text }
+
+  - name: gallery
+    label: "Galeri / Gallery"
+    type: file
+    path: _data/gallery.yml
+    list: true
+    fields:
+      - { name: image, label: "Foto asal (dengan kebenaran) / Original photo (with permission)", type: image }
+      - { name: caption_ms, label: "Kapsyen (BM)", type: string }
+      - { name: caption_en, label: "Caption (EN)", type: string }
+
+  - name: sponsors
+    label: "Penaja / Sponsors"
+    type: file
+    path: _data/sponsors.yml
+    list: true
+    fields:
+      - { name: name, label: "Nama penaja / Sponsor name", type: string }
+      - { name: logo, label: "Logo", type: image }
+      - { name: link, label: "Laman web (pilihan) / Website (optional)", type: string }

@@ -1,0 +1,8 @@
+{%- assign L = page.lang | default: "ms" -%}
+{%- assign nav_item = site.data.i18n.nav | where: "ref", page.ref | first -%}
+<section class="page-head">
+  <div class="container">
+    <h1>{{ nav_item[L] }}</h1>
+    {%- if include.lead %}<p class="lead">{{ include.lead }}</p>{% endif %}
+  </div>
+</section>

@@ -1,0 +1,44 @@
+# Timeline. status: "done" or "planned".
+# phases: optional list of stages inside one Siri.
+# show_care_packs: true shows the care pack number (from settings) on that entry.
+- title_ms: "Siri 1"
+  title_en: "Series 1"
+  date_ms: ""
+  date_en: ""
+  status: done
+  summary_ms: ""
+  summary_en: ""
+  phases: []
+- title_ms: "Siri 2"
+  title_en: "Series 2"
+  date_ms: ""
+  date_en: ""
+  status: done
+  summary_ms: ""
+  summary_en: ""
+  phases: []
+- title_ms: "Siri 3"
+  title_en: "Series 3"
+  date_ms: "19 Ogos 2026 – 24 Apr 2027"
+  date_en: "19 Aug 2026 – 24 Apr 2027"
+  status: planned
+  show_care_packs: true
+  summary_ms: "Siri 3 sedang dirancang dan belum dilaksanakan."
+  summary_en: "Series 3 is being planned and has not taken place yet."
+  phases:
+    - name_ms: "Perancangan"
+      name_en: "Planning"
+      date_ms: "19 Ogos – 31 Okt 2026"
+      date_en: "19 Aug – 31 Oct 2026"
+    - name_ms: "Pendanaan"
+      name_en: "Funding"
+      date_ms: "1 Nov 2026 – 28 Feb 2027"
+      date_en: "1 Nov 2026 – 28 Feb 2027"
+    - name_ms: "Pra-pelaksanaan"
+      name_en: "Pre-implementation"
+      date_ms: "1 – 31 Mac 2027"
+      date_en: "1 – 31 Mar 2027"
+    - name_ms: "Pelaksanaan"
+      name_en: "Implementation"
+      date_ms: "20 – 24 Apr 2027"
+      date_en: "20 – 24 Apr 2027"

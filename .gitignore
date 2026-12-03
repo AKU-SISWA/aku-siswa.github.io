@@ -1,0 +1,11 @@
+# Built site and caches (Jekyll makes these, never commit them)
+_site/
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
+vendor/
+.bundle/
+
+# Source document with private details: NEVER commit
+RINGKASAN_EKSEKUTIF_3.pdf
+/*.pdf
