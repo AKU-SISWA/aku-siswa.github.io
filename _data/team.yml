@@ -12,10 +12,12 @@
   group: committee
   role_ms: Ketua Pengarah
   role_en: Director
-- name: Alif Aiman
+  photo: /assets/img/uploads/IMG_9848.JPG
+- name: Muhd Alif Aiman
   group: committee
   role_ms: Timbalan Ketua Pengarah
   role_en: Deputy Director
+  photo: /assets/img/uploads/IMG_9778.JPG
 - name: Syafiq Akmal
   group: committee
   role_ms: Timbalan Ketua Pengarah 2
@@ -24,10 +26,12 @@
   group: committee
   role_ms: Setiausaha
   role_en: Secretary
-- name: Nik Amna
+  photo: /assets/img/uploads/ZAFEERAH.png
+- name: Nik Amna Qistina
   group: committee
   role_ms: Timbalan Setiausaha
   role_en: Deputy Secretary
+  photo: /assets/img/uploads/AMNA.png
 - name: Irdina Hadfina
   group: committee
   role_ms: Bendahari
