@@ -9,10 +9,8 @@ organiser: "Kolej Ibrahim Yaakub, UKM"
 baseurl: "/aku-siswa"
 url: "https://amzarazizol.github.io"
 
-# Web3Forms access key for the contribution form.
-# PLACEHOLDER: replace with the real key when it is provided.
-# While this placeholder is here, the form shows "not active yet".
-web3forms_access_key: "YOUR_WEB3FORMS_ACCESS_KEY"
+# The contribution form is a Google Form. Its link is in
+# _data/settings.yml (google_form_ms / google_form_en), editable in Pages CMS.
 
 # Default language is Bahasa Melayu
 defaults:

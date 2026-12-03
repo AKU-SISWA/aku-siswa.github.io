@@ -167,63 +167,18 @@ form:
   intro:
     ms: "Isi borang ini dan pasukan kami akan menghubungi anda. Tiada bayaran dibuat di laman ini."
     en: "Fill in this form and our team will contact you. No payment is made on this site."
-  name:
-    ms: "Nama penuh"
-    en: "Full name"
-  org:
-    ms: "Organisasi (pilihan)"
-    en: "Organisation (optional)"
-  phone:
-    ms: "Nombor telefon"
-    en: "Phone number"
-  email:
-    ms: "E-mel"
-    en: "E-mail"
-  type:
-    ms: "Jenis sumbangan"
-    en: "Contribution type"
-  type_money:
-    ms: "Wang"
-    en: "Money"
-  type_goods:
-    ms: "Barangan"
-    en: "Goods"
-  type_volunteer:
-    ms: "Sukarelawan"
-    en: "Volunteer"
-  details:
-    ms: "Jumlah atau butiran"
-    en: "Amount or details"
-  details_hint:
-    ms: "Contoh: jumlah anggaran, jenis barangan, atau masa anda boleh menyertai"
-    en: "E.g. estimated amount, type of goods, or when you can join"
-  message:
-    ms: "Mesej (pilihan)"
-    en: "Message (optional)"
-  consent:
-    ms: "Saya bersetuju maklumat ini digunakan untuk menghubungi saya tentang sumbangan saya, dan dihantar melalui perkhidmatan Web3Forms."
-    en: "I agree that this information is used to contact me about my contribution, and is sent through the Web3Forms service."
-  required:
-    ms: "Wajib diisi"
-    en: "Required"
   no_sensitive:
     ms: "Jangan masukkan nombor kad pengenalan atau butiran bank."
     en: "Do not enter IC numbers or bank details."
-  submit:
-    ms: "Hantar"
-    en: "Send"
-  sending:
-    ms: "Menghantar..."
-    en: "Sending..."
+  open_tab:
+    ms: "Borang tidak dipaparkan? Buka dalam tab baharu"
+    en: "Form not showing? Open it in a new tab"
+  loading:
+    ms: "Memuatkan borang..."
+    en: "Loading form..."
   close:
     ms: "Tutup"
     en: "Close"
-  success:
-    ms: "Terima kasih! Borang anda telah dihantar. Kami akan menghubungi anda tidak lama lagi."
-    en: "Thank you! Your form has been sent. We will contact you soon."
-  error:
-    ms: "Maaf, borang tidak dapat dihantar. Sila cuba lagi sebentar nanti."
-    en: "Sorry, the form could not be sent. Please try again later."
   not_active:
-    ms: "Borang ini belum aktif (kunci Web3Forms belum dimasukkan). Tiada data dihantar."
-    en: "This form is not active yet (Web3Forms key not added). No data was sent."
+    ms: "Borang sumbangan akan dibuka tidak lama lagi."
+    en: "The contribution form will open soon."

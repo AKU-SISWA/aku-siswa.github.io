@@ -517,6 +517,13 @@ p { margin: 0 0 1em; }
 .consent input { width: 20px; height: 20px; margin-top: 2px; flex: none; accent-color: var(--cyan-600); }
 abbr[title] { color: #c0392b; text-decoration: none; }
 .hp { position: absolute; left: -9999px; }
+/* Google Form inside the pop-up */
+.dialog--gform { width: min(720px, calc(100% - 24px)); }
+.gform-wrap { position: relative; margin: 4px 0 8px; border-radius: 16px; overflow: hidden; background: #fff; border: 1px solid #cfe9f6; }
+.gform { display: block; width: 100%; height: min(70vh, 900px); border: 0; }
+.gform-loading { position: absolute; inset: 0; display: grid; place-items: center; margin: 0; color: var(--muted); font-weight: 600; }
+.gform-ready .gform-loading { display: none; }
+.gform-open { font-size: .88rem; margin: 0 0 12px; }
 .form-notice { padding: 10px 14px; border-radius: 12px; font-weight: 600; background: #fff1c9; color: #7a5b00; border: 1.5px dashed #d9a400; }
 .form-status { padding: 10px 14px; border-radius: 12px; font-weight: 600; }
 .form-status.is-success { background: #dff5e8; color: #17663a; }

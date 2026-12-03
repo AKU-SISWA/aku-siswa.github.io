@@ -34,6 +34,8 @@ content:
       - { name: sponsor_benefits_en, label: "Sponsor benefits (EN)", type: string, list: true }
       - { name: sponsors_intro_ms, label: "Ayat pengenalan penaja (BM)", type: string }
       - { name: sponsors_intro_en, label: "Sponsors intro line (EN)", type: string }
+      - { name: google_form_ms, label: "Pautan Google Form (BM) / Google Form link (BM)", type: string }
+      - { name: google_form_en, label: "Pautan Google Form (EN) / Google Form link (EN) – boleh sama / can be the same", type: string }
       - { name: contact_email, label: "E-mel untuk dihubungi / Contact e-mail", type: string }
       - { name: contact_phone, label: "Telefon / Phone", type: string }
       - { name: contact_address_ms, label: "Alamat (BM)", type: text }

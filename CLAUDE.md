@@ -8,7 +8,7 @@ I build the foundation. A non-coder will add text and photos later.
 ## Stack
 - Jekyll, hosted on GitHub Pages (public repository)
 - Pages CMS for the editor login (`.pages.yml`)
-- Web3Forms to send contribution form entries to e-mail (no Google Form)
+- Google Form for contributions, shown inside the Sumbang pop-up (changed from Web3Forms at the owner's request). Answers go to the owner's Google Sheet / e-mail alerts.
 
 ## Languages
 Bahasa Melayu (default) and English, with a language switch. Every editable field has both.
@@ -26,13 +26,10 @@ Bahasa Melayu (default) and English, with a language switch. Every editable fiel
 6. Sumbangan / Contribute: target amount only (no budget breakdown), sponsor benefits, and a "Sumbang" button that opens the contribution form
 
 ## Contribution form
-- The "Sumbang" buttons (Home and Contribute) open a pop-up form in BM and English
-- Fields: full name (required), organisation (optional), phone (required), e-mail (required), contribution type: money, goods, volunteer (required), amount or details (required), message (optional)
-- Required consent tick box: the data is used to contact the person about their contribution and is sent through Web3Forms
-- Submits to e-mail through Web3Forms, without opening the visitor's e-mail app
-- Spam protection, plus clear success and error messages
+- The "Sumbang" buttons (Home and Contribute) open a pop-up that shows the Google Form, with a "open in new tab" fallback link
+- Form links: `google_form_ms` / `google_form_en` in `_data/settings.yml` (editable in Pages CMS); empty = "form opens soon" notice
+- The owner builds the Google Form with: full name (required), organisation (optional), phone (required), e-mail (required), contribution type: money, goods, volunteer (required), amount or details (required), message (optional), and a required consent question
 - Never ask for IC numbers or bank details; no payment is taken on the site
-- Use a placeholder for the access key until I provide it
 7. Hubungi / Contact
 
 ## Editable in Pages CMS
@@ -54,4 +51,4 @@ Blue theme matching the program slides. Mobile first.
 - I work in the cloud. Work on a branch, show me screenshots of the pages, and do not merge into main or turn on GitHub Pages until I approve.
 
 ## Waiting from me
-Logo, original photos (with permission), sponsor logos, Web3Forms access key, contact details to publish.
+Original photos (with permission), sponsor logos, Google Form link.
