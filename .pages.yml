@@ -14,7 +14,10 @@ content:
     fields:
       - { name: target_amount, label: "Jumlah sasaran / Target amount (cth. RM 50,000) – kosongkan jika belum sah", type: string }
       - { name: siri3_care_packs, label: "Bilangan pek penjagaan Siri 3 / Siri 3 care packs – kosongkan jika belum sah", type: string }
-      - { name: logo, label: "Logo", type: image }
+      - { name: session, label: "Sesi / Session (cth. Sesi 2026/2027)", type: string }
+      - { name: logo, label: "Logo penuh (teks gelap) / Full logo (dark text)", type: image }
+      - { name: logo_white, label: "Logo penuh (teks putih) / Full logo (white text)", type: image }
+      - { name: logo_icon, label: "Ikon logo / Logo icon", type: image }
       - { name: intro_ms, label: "Pengenalan ringkas (BM)", type: text }
       - { name: intro_en, label: "Short intro (EN)", type: text }
       - { name: about_ms, label: "Tentang kami (BM)", type: text }
@@ -25,8 +28,12 @@ content:
       - { name: economic_focus_en, label: "Economic focus (EN)", type: text }
       - { name: villages_ms, label: "Kg. Senangkar & Kg. Abu (BM)", type: text }
       - { name: villages_en, label: "Kg. Senangkar & Kg. Abu (EN)", type: text }
+      - { name: student_impact_ms, label: "Impak kepada mahasiswa (BM)", type: string, list: true }
+      - { name: student_impact_en, label: "Impact on students (EN)", type: string, list: true }
       - { name: sponsor_benefits_ms, label: "Manfaat penaja (BM)", type: string, list: true }
       - { name: sponsor_benefits_en, label: "Sponsor benefits (EN)", type: string, list: true }
+      - { name: sponsors_intro_ms, label: "Ayat pengenalan penaja (BM)", type: string }
+      - { name: sponsors_intro_en, label: "Sponsors intro line (EN)", type: string }
       - { name: contact_email, label: "E-mel untuk dihubungi / Contact e-mail", type: string }
       - { name: contact_phone, label: "Telefon / Phone", type: string }
       - { name: contact_address_ms, label: "Alamat (BM)", type: text }
@@ -43,8 +50,19 @@ content:
     fields:
       - { name: title_ms, label: "Nama projek (BM)", type: string, required: true }
       - { name: title_en, label: "Project name (EN)", type: string, required: true }
-      - { name: summary_ms, label: "Penerangan (BM)", type: text }
-      - { name: summary_en, label: "Description (EN)", type: text }
+      - name: focus
+        label: "Fokus / Focus"
+        type: select
+        options:
+          values:
+            - { value: sosial, label: "Sosial / Social" }
+            - { value: ekonomi, label: "Ekonomi / Economic" }
+      - { name: summary_ms, label: "Masalah utama (BM)", type: text }
+      - { name: summary_en, label: "Main problem (EN)", type: text }
+      - { name: activities_ms, label: "Aktiviti (BM)", type: string, list: true }
+      - { name: activities_en, label: "Activities (EN)", type: string, list: true }
+      - { name: impact_ms, label: "Impak dijangka (BM)", type: text }
+      - { name: impact_en, label: "Expected impact (EN)", type: text }
       - { name: image, label: "Gambar / Photo", type: image }
 
   - name: timeline
@@ -67,6 +85,8 @@ content:
       - { name: show_care_packs, label: "Tunjuk bilangan pek penjagaan / Show care pack number", type: boolean }
       - { name: summary_ms, label: "Ringkasan (BM)", type: text }
       - { name: summary_en, label: "Summary (EN)", type: text }
+      - { name: items_ms, label: "Kandungan siri (BM)", type: string, list: true }
+      - { name: items_en, label: "Series contents (EN)", type: string, list: true }
       - name: phases
         label: "Fasa / Phases"
         type: object
@@ -77,6 +97,16 @@ content:
           - { name: date_ms, label: "Tarikh (BM)", type: string }
           - { name: date_en, label: "Date (EN)", type: string }
 
+  - name: stats
+    label: "Angka Utama / Key Numbers (Home)"
+    type: file
+    path: _data/stats.yml
+    list: true
+    fields:
+      - { name: number, label: "Nombor (angka sahaja) / Number (digits only)", type: number }
+      - { name: label_ms, label: "Label (BM)", type: string }
+      - { name: label_en, label: "Label (EN)", type: string }
+
   - name: team
     label: "Barisan Kepimpinan / Leadership Team"
     type: file
@@ -84,6 +114,13 @@ content:
     list: true
     fields:
       - { name: name, label: "Nama / Name", type: string }
+      - name: group
+        label: "Kumpulan / Group"
+        type: select
+        options:
+          values:
+            - { value: advisor, label: "Penasihat / Advisor" }
+            - { value: committee, label: "Jawatankuasa / Committee" }
       - { name: role_ms, label: "Jawatan (BM)", type: string }
       - { name: role_en, label: "Role (EN)", type: string }
       - { name: photo, label: "Foto / Photo (dengan kebenaran / with permission)", type: image }
@@ -117,5 +154,8 @@ content:
     list: true
     fields:
       - { name: name, label: "Nama penaja / Sponsor name", type: string }
-      - { name: logo, label: "Logo", type: image }
+      - { name: session, label: "Sesi / Session (cth. Sesi 2026/2027)", type: string }
+      - { name: logo, label: "Logo penuh (teks gelap) / Full logo (dark text)", type: image }
+      - { name: logo_white, label: "Logo penuh (teks putih) / Full logo (white text)", type: image }
+      - { name: logo_icon, label: "Ikon logo / Logo icon", type: image }
       - { name: link, label: "Laman web (pilihan) / Website (optional)", type: string }

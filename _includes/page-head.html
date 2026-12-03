@@ -1,8 +1,10 @@
 {%- assign L = page.lang | default: "ms" -%}
 {%- assign nav_item = site.data.i18n.nav | where: "ref", page.ref | first -%}
 <section class="page-head">
+  <div class="blobs" aria-hidden="true"><span></span><span></span><span></span></div>
   <div class="container">
-    <h1>{{ nav_item[L] }}</h1>
-    {%- if include.lead %}<p class="lead">{{ include.lead }}</p>{% endif %}
+    <p class="eyebrow reveal">AKU-SISWA 3.0</p>
+    <h1 class="reveal">{{ nav_item[L] }}</h1>
+    {%- if include.lead %}<p class="lead reveal">{{ include.lead }}</p>{% endif %}
   </div>
 </section>

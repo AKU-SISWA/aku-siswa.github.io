@@ -8,6 +8,7 @@ layout: default
 {%- assign k_date = "date_" | append: L -%}
 {%- assign k_sum = "summary_" | append: L -%}
 {%- assign k_name = "name_" | append: L -%}
+{%- assign k_items = "items_" | append: L -%}
 
 {%- assign lead = t.timeline_lead[L] -%}
 {% include page-head.html lead=lead %}
@@ -16,19 +17,25 @@ layout: default
   <div class="container narrow">
     <ol class="timeline">
       {%- for e in site.data.timeline -%}
-      <li class="tl-item tl-item--{{ e.status }}">
+      <li class="tl-item tl-item--{{ e.status }} reveal">
         <div class="tl-dot" aria-hidden="true"></div>
-        <div class="tl-card">
+        <div class="tl-card glass">
           <div class="tl-head">
             <h2>{{ e[k_title] }}</h2>
             <span class="badge badge--{{ e.status }}">{% if e.status == "planned" %}{{ ui.planned[L] }}{% else %}{{ ui.done[L] }}{% endif %}</span>
           </div>
           <p class="tl-date">{% if e[k_date] != "" %}{{ e[k_date] }}{% else %}{% include ph.html label="Tarikh / Date" %}{% endif %}</p>
-          {%- if e[k_sum] != "" -%}<p>{{ e[k_sum] }}</p>{%- else -%}<p>{% include ph.html label="Ringkasan / Summary" %}</p>{%- endif -%}
+          {%- if e[k_sum] != "" -%}<p>{{ e[k_sum] }}</p>{%- endif -%}
 
-          {%- if e.show_care_packs %}
-          <p class="tl-extra"><strong>{{ t.care_packs[L] }}:</strong>
-            {% if site.data.settings.siri3_care_packs != "" %}{{ site.data.settings.siri3_care_packs }}{% else %}{% include ph.html %}{% endif %}</p>
+          {%- if e[k_items] and e[k_items].size > 0 %}
+          <ul class="chips">
+            {%- for it in e[k_items] %}<li>{{ it }}</li>{% endfor -%}
+            {%- if e.show_care_packs %}
+            <li class="chip-ph">{% if site.data.settings.siri3_care_packs != "" %}{{ site.data.settings.siri3_care_packs }}{% else %}{% include ph.html %}{% endif %} {% if L == "ms" %}bakul kasih{% else %}care packs{% endif %}</li>
+            {%- endif %}
+          </ul>
+          {%- elsif e[k_sum] == "" -%}
+          <p>{% include ph.html label="Ringkasan / Summary" %}</p>
           {%- endif %}
 
           {%- if e.phases and e.phases.size > 0 %}

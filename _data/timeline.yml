@@ -1,5 +1,5 @@
 # Timeline. status: "done" or "planned".
-# phases: optional list of stages inside one Siri.
+# items: what the Siri included. phases: optional stages inside one Siri.
 # show_care_packs: true shows the care pack number (from settings) on that entry.
 - title_ms: "Siri 1"
   title_en: "Series 1"
@@ -8,6 +8,22 @@
   status: done
   summary_ms: ""
   summary_en: ""
+  items_ms:
+    - "Akuaponik Rakyat"
+    - "Hidroponik Rakyat"
+    - "15 lampu jalan solar"
+    - "3 panel solar"
+    - "50 bakul kasih"
+    - "85 set alat tulis"
+    - "Bengkel Asli Preneur"
+  items_en:
+    - "Community aquaponics"
+    - "Community hydroponics"
+    - "15 solar street lamps"
+    - "3 solar panels"
+    - "50 care packs"
+    - "85 stationery sets"
+    - "Bengkel Asli Preneur workshop"
   phases: []
 - title_ms: "Siri 2"
   title_en: "Series 2"
@@ -16,6 +32,14 @@
   status: done
   summary_ms: ""
   summary_en: ""
+  items_ms:
+    - "15 lampu jalan solar"
+    - "100 set alat tulis"
+    - "50 bakul kasih"
+  items_en:
+    - "15 solar street lamps"
+    - "100 stationery sets"
+    - "50 care packs"
   phases: []
 - title_ms: "Siri 3"
   title_en: "Series 3"
@@ -23,8 +47,20 @@
   date_en: "19 Aug 2026 – 24 Apr 2027"
   status: planned
   show_care_packs: true
-  summary_ms: "Siri 3 sedang dirancang dan belum dilaksanakan."
-  summary_en: "Series 3 is being planned and has not taken place yet."
+  summary_ms: "Siri 3 sedang dirancang dan belum dilaksanakan. Perancangan:"
+  summary_en: "Series 3 is being planned and has not taken place yet. Plans:"
+  items_ms:
+    - "20 lampu jalan solar"
+    - "6 panel solar"
+    - "Taman AKU-SISWA"
+    - "100 set alat tulis"
+    - "Bengkel Asli Preneur"
+  items_en:
+    - "20 solar street lamps"
+    - "6 solar panels"
+    - "Taman AKU-SISWA garden"
+    - "100 stationery sets"
+    - "Bengkel Asli Preneur workshop"
   phases:
     - name_ms: "Perancangan"
       name_en: "Planning"

@@ -9,30 +9,38 @@ layout: default
 {%- assign k_eco = "economic_focus_" | append: L -%}
 {%- assign k_vil = "villages_" | append: L -%}
 {%- assign k_role = "role_" | append: L -%}
+{%- assign k_imp = "student_impact_" | append: L -%}
 
 {% include page-head.html %}
 
 <section class="section">
-  <div class="container narrow">
-    <h2 class="section-title">{{ t.who_we_are[L] }}</h2>
-    {%- if s[k_about] != "" -%}<p>{{ s[k_about] }}</p>{%- else -%}<p>{% include ph.html label="Latar belakang program / Programme background" %}</p>{%- endif -%}
+  <div class="container about-intro">
+    <div class="reveal">
+      <h2 class="section-title">{{ t.who_we_are[L] }}</h2>
+      {%- if s[k_about] != "" -%}<p class="big-p">{{ s[k_about] }}</p>{%- else -%}<p>{% include ph.html label="Latar belakang program / Programme background" %}</p>{%- endif -%}
+    </div>
+    <div class="logo-orb logo-orb--sm tilt reveal">
+      <img src="{{ s.logo | relative_url }}" alt="Logo Aspirasi Komuniti Unggul" width="900" height="343" loading="lazy">
+    </div>
   </div>
 </section>
 
 <section class="section section--tint">
   <div class="container">
     <div class="grid grid--2">
-      <article class="card card--focus">
+      <article class="card glass tilt reveal">
         <div class="card-icon" aria-hidden="true">
           <svg viewBox="0 0 24 24"><circle cx="8" cy="8" r="3"/><circle cx="16" cy="8" r="3"/><path d="M2 20c0-3.3 2.7-6 6-6s6 2.7 6 6M10 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/></svg>
         </div>
+        <p class="eyebrow">01</p>
         <h3>{{ t.social_focus[L] }}</h3>
         {%- if s[k_soc] != "" -%}<p>{{ s[k_soc] }}</p>{%- else -%}<p>{% include ph.html %}</p>{%- endif -%}
       </article>
-      <article class="card card--focus">
+      <article class="card glass tilt reveal" style="--d: 1">
         <div class="card-icon" aria-hidden="true">
           <svg viewBox="0 0 24 24"><path d="M3 20h18M6 16v-5M11 16V8M16 16v-7M21 4l-6 5-4-3-8 6"/></svg>
         </div>
+        <p class="eyebrow">02</p>
         <h3>{{ t.economic_focus[L] }}</h3>
         {%- if s[k_eco] != "" -%}<p>{{ s[k_eco] }}</p>{%- else -%}<p>{% include ph.html %}</p>{%- endif -%}
       </article>
@@ -42,33 +50,49 @@ layout: default
 
 <section class="section">
   <div class="container">
-    <h2 class="section-title">{{ t.communities[L] }}</h2>
-    <p class="section-sub">{{ t.location[L] }}</p>
+    <h2 class="section-title reveal">{{ t.communities[L] }}</h2>
+    <p class="section-sub reveal">{{ t.location[L] }}</p>
     <div class="grid grid--2">
-      <article class="card place">
-        {% include photo.html src="" alt="Kg. Senangkar" %}
-        <h3>Kg. Senangkar</h3>
+      <article class="card glass place tilt reveal">
+        {% include photo.html src="" alt="Kampung Senangkar" %}
+        <h3>Kampung Senangkar</h3>
       </article>
-      <article class="card place">
-        {% include photo.html src="" alt="Kg. Abu" %}
-        <h3>Kg. Abu</h3>
+      <article class="card glass place tilt reveal" style="--d: 1">
+        {% include photo.html src="" alt="Kampung Abu" %}
+        <h3>Kampung Abu</h3>
       </article>
     </div>
-    {%- if s[k_vil] != "" -%}<p class="mt">{{ s[k_vil] }}</p>{%- else -%}<p class="mt">{% include ph.html label="Maklumat kampung / Village information" %}</p>{%- endif -%}
+    {%- if s[k_vil] != "" -%}<p class="mt reveal">{{ s[k_vil] }}</p>{%- else -%}<p class="mt">{% include ph.html label="Maklumat kampung / Village information" %}</p>{%- endif -%}
   </div>
 </section>
 
+{%- if s[k_imp] and s[k_imp].size > 0 %}
 <section class="section section--tint">
   <div class="container">
-    <h2 class="section-title">{{ t.team[L] }}</h2>
-    <div class="grid grid--4">
-      {%- for m in site.data.team -%}
-      <article class="card person">
-        {% include photo.html src=m.photo alt=m.name class="photo--round" %}
-        <h3>{% if m.name != "" %}{{ m.name }}{% else %}{% include ph.html %}{% endif %}</h3>
-        <p class="muted">{% if m[k_role] != "" %}{{ m[k_role] }}{% else %}{% include ph.html label="Jawatan / Role" %}{% endif %}</p>
-      </article>
+    <h2 class="section-title reveal">{{ t.student_impact[L] }}</h2>
+    <ul class="pill-list">
+      {%- for i in s[k_imp] -%}
+      <li class="glass reveal" style="--d: {{ forloop.index0 }}"><span>0{{ forloop.index }}</span>{{ i }}</li>
       {%- endfor -%}
+    </ul>
+  </div>
+</section>
+{%- endif %}
+
+<section class="section">
+  <div class="container">
+    <h2 class="section-title reveal">{{ t.team[L] }}</h2>
+    {%- assign advisors = site.data.team | where: "group", "advisor" -%}
+    {%- assign committee = site.data.team | where_exp: "m", "m.group != 'advisor'" -%}
+    {%- if advisors.size > 0 %}
+    <h3 class="sub-title reveal">{{ t.advisors[L] }}</h3>
+    <div class="grid grid--4 team-grid">
+      {%- for m in advisors -%}{% include person.html m=m %}{%- endfor -%}
+    </div>
+    {%- endif %}
+    <h3 class="sub-title reveal">{{ t.committee[L] }}</h3>
+    <div class="grid grid--4 team-grid">
+      {%- for m in committee -%}{% include person.html m=m %}{%- endfor -%}
     </div>
   </div>
 </section>

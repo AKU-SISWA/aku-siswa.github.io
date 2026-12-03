@@ -1,0 +1,14 @@
+# Numbers on the home page (they count up when they appear).
+# number: digits only. Use only confirmed numbers.
+- number: 30
+  label_ms: "Lampu jalan solar (Siri 1 & 2)"
+  label_en: "Solar street lamps (Series 1 & 2)"
+- number: 100
+  label_ms: "Bakul kasih (Siri 1 & 2)"
+  label_en: "Care packs (Series 1 & 2)"
+- number: 185
+  label_ms: "Set alat tulis (Siri 1 & 2)"
+  label_en: "Stationery sets (Series 1 & 2)"
+- number: 27
+  label_ms: "Penaja & rakan kolaborasi"
+  label_en: "Sponsors & partners"

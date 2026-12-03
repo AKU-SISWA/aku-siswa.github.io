@@ -11,7 +11,8 @@ layout: default
 
 <section class="section">
   <div class="container">
-    <div class="target">
+    <div class="target glass reveal">
+      <div class="target-shine" aria-hidden="true"></div>
       <p class="target-label">{{ t.target[L] }}</p>
       <p class="target-amount">{% if s.target_amount != "" %}{{ s.target_amount }}{% else %}{% include ph.html label="RM ..." %}{% endif %}</p>
       {% include donate-button.html class="btn--lg" %}
@@ -21,7 +22,7 @@ layout: default
 
 <section class="section section--tint">
   <div class="container grid grid--2">
-    <article class="card">
+    <article class="card glass tilt reveal">
       <h2 class="card-title">{{ t.benefits[L] }}</h2>
       {%- if s[k_ben] and s[k_ben].size > 0 -%}
       <ul class="ticks">
@@ -31,7 +32,7 @@ layout: default
       <p>{% include ph.html label="Manfaat penaja / Sponsor benefits" %}</p>
       {%- endif -%}
     </article>
-    <article class="card">
+    <article class="card glass tilt reveal" style="--d: 1">
       <h2 class="card-title">{{ t.how_to[L] }}</h2>
       <ol class="steps">
         <li>{% if L == "ms" %}Tekan butang <strong>Sumbang</strong>.{% else %}Press the <strong>Contribute</strong> button.{% endif %}</li>

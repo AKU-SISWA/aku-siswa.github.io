@@ -1,20 +1,18 @@
 {%- assign L = page.lang | default: "ms" -%}
-{%- assign s = site.data.settings -%}
 <footer class="site-footer">
+  <div class="footer-glow" aria-hidden="true"></div>
   <div class="container footer-inner">
     <div>
-      <p class="footer-title">AKU-SISWA 3.0</p>
-      <p>{{ site.full_name }}<br>{{ site.organiser }}</p>
+      <img class="footer-logo" src="{{ site.data.settings.logo_white | relative_url }}" alt="Aspirasi Komuniti Unggul" width="260" height="99" loading="lazy">
+      <p>{{ site.full_name }} · {{ site.organiser }}</p>
       <p class="footer-slogan">“{{ site.data.i18n.ui.slogan[L] }}”</p>
     </div>
-    <div>
-      <ul class="footer-links">
-        {%- for item in site.data.i18n.nav -%}
-        {%- assign target = site.pages | where: "ref", item.ref | where: "lang", L | first -%}
-        <li><a href="{{ target.url | relative_url }}">{{ item[L] }}</a></li>
-        {%- endfor -%}
-      </ul>
-    </div>
+    <ul class="footer-links">
+      {%- for item in site.data.i18n.nav -%}
+      {%- assign target = site.pages | where: "ref", item.ref | where: "lang", L | first -%}
+      <li><a href="{{ target.url | relative_url }}">{{ item[L] }}</a></li>
+      {%- endfor -%}
+    </ul>
   </div>
   <p class="container footer-copy">© {{ site.time | date: "%Y" }} AKU-SISWA, {{ site.organiser }}. {{ site.data.i18n.ui.footer_rights[L] }}</p>
 </footer>

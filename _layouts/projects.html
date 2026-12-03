@@ -5,24 +5,38 @@ layout: default
 {%- assign t = site.data.i18n.sections -%}
 {%- assign k_title = "title_" | append: L -%}
 {%- assign k_sum = "summary_" | append: L -%}
+{%- assign k_act = "activities_" | append: L -%}
+{%- assign k_imp = "impact_" | append: L -%}
 
 {%- assign lead = t.projects_lead[L] -%}
 {% include page-head.html lead=lead %}
 
 <section class="section">
-  <div class="container">
-    <div class="grid grid--2">
-      {%- for p in site.data.projects -%}
-      {%- assign ptitle = p[k_title] -%}
-      <article class="card project" id="projek-{{ forloop.index }}">
+  <div class="container project-list">
+    {%- for p in site.data.projects -%}
+    {%- assign ptitle = p[k_title] -%}
+    {%- assign fkey = "focus_" | append: p.focus -%}
+    <article class="project glass reveal" id="projek-{{ forloop.index }}">
+      <div class="project-media tilt">
         {% include photo.html src=p.image alt=ptitle %}
-        <div class="card-body">
-          <p class="card-num">{{ forloop.index | prepend: "0" | slice: -2, 2 }}</p>
-          <h2 class="card-title">{{ p[k_title] }}</h2>
-          {%- if p[k_sum] != "" -%}<p>{{ p[k_sum] }}</p>{%- else -%}<p>{% include ph.html label="Penerangan projek / Project description" %}</p>{%- endif -%}
-        </div>
-      </article>
-      {%- endfor -%}
-    </div>
+        <span class="project-num">0{{ forloop.index }}</span>
+      </div>
+      <div class="project-body">
+        {%- if p.focus %}<span class="tag tag--{{ p.focus }}">{{ t[fkey][L] }}</span>{% endif %}
+        <h2 class="card-title">{{ ptitle }}</h2>
+        <p class="label">{{ t.problem[L] }}</p>
+        {%- if p[k_sum] != "" -%}<p>{{ p[k_sum] }}</p>{%- else -%}<p>{% include ph.html label="Penerangan projek / Project description" %}</p>{%- endif -%}
+        {%- if p[k_act] and p[k_act].size > 0 %}
+        <p class="label">{{ t.activities[L] }}</p>
+        <ul class="ticks">
+          {%- for a in p[k_act] %}<li>{{ a }}</li>{% endfor -%}
+        </ul>
+        {%- endif %}
+        {%- if p[k_imp] and p[k_imp] != "" %}
+        <div class="impact"><strong>{{ t.impact[L] }}:</strong> {{ p[k_imp] }}</div>
+        {%- endif %}
+      </div>
+    </article>
+    {%- endfor -%}
   </div>
 </section>

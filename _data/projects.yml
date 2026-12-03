@@ -1,21 +1,69 @@
-# Projects. Descriptions are empty until the real text is confirmed.
+# Siri 3 projects (planned). Each has: problem, planned activities, expected impact.
 - title_ms: "Solar Street Lamp"
   title_en: "Solar Street Lamp"
-  summary_ms: ""
-  summary_en: ""
+  focus: sosial
+  summary_ms: "Ketiadaan lampu jalan sebagai sumber pencahayaan utama kampung menjejaskan kehidupan masyarakat Orang Asli."
+  summary_en: "The lack of street lights as the main source of village lighting affects the lives of the Orang Asli community."
+  activities_ms:
+    - "Pemasangan 20 unit lampu jalan solar di Kampung Senangkar dan Kampung Abu"
+    - "Pendedahan penyelenggaraan dan penjagaan lampu jalan solar"
+  activities_en:
+    - "Installing 20 solar street lamps in Kampung Senangkar and Kampung Abu"
+    - "Training on maintaining and caring for the solar street lamps"
+  impact_ms: "Tenaga boleh baharu yang menjaga ekosistem, keselamatan lebih baik dan pergerakan lebih mudah pada waktu malam."
+  impact_en: "Renewable energy that protects the ecosystem, better safety and easier movement at night."
   image: ""
 - title_ms: "Taman AKU-SISWA"
   title_en: "Taman AKU-SISWA"
-  summary_ms: ""
-  summary_en: ""
+  focus: ekonomi
+  summary_ms: "Kebanyakan penduduk luar bandar bergantung kepada pertanian sara diri dan sumber semula jadi untuk kelangsungan hidup."
+  summary_en: "Most rural residents depend on subsistence farming and natural resources to make a living."
+  activities_ms:
+    - "Pembinaan Taman AKU-SISWA"
+    - "Pengenalan teknologi hidroponik"
+    - "Kaedah pemasangan 5 sistem hidroponik"
+    - "Penjagaan sistem hidroponik"
+  activities_en:
+    - "Building Taman AKU-SISWA (the AKU-SISWA garden)"
+    - "Introduction to hydroponic technology"
+    - "How to set up 5 hydroponic systems"
+    - "Caring for the hydroponic systems"
+  impact_ms: "Pengetahuan pertanian moden dan galakan menceburi agro-teknologi sebagai model perniagaan kecil."
+  impact_en: "Knowledge of modern farming and encouragement to take up agro-technology as a small business model."
   image: ""
 - title_ms: "Bengkel Asli Preneur"
   title_en: "Bengkel Asli Preneur"
-  summary_ms: ""
-  summary_en: ""
+  focus: ekonomi
+  summary_ms: "Kekurangan kemahiran digital dan keusahawanan berasaskan teknologi menjejaskan potensi ekonomi usahawan Orang Asli."
+  summary_en: "A lack of digital and technology-based business skills limits the economic potential of Orang Asli entrepreneurs."
+  activities_ms:
+    - "Asas keusahawanan"
+    - "Asas fotografi, videografi, suntingan video dan poster"
+    - "Asas pemasaran digital serta pendaftaran usahawan Shopee dan TikTok"
+    - "Asas penggunaan Kecerdasan Buatan (AI)"
+  activities_en:
+    - "Entrepreneurship basics"
+    - "Basics of photography, videography, video and poster editing"
+    - "Digital marketing basics and seller registration on Shopee and TikTok"
+    - "Basics of using Artificial Intelligence (AI)"
+  impact_ms: "Kemahiran asas perniagaan serta literasi dan aplikasi digital."
+  impact_en: "Basic business skills plus digital literacy and digital tools."
   image: ""
 - title_ms: "Projek Impian Komuniti"
   title_en: "Projek Impian Komuniti"
-  summary_ms: ""
-  summary_en: ""
+  focus: sosial
+  summary_ms: "Kekurangan fasiliti kampung merencatkan aktiviti sosial masyarakat kampung."
+  summary_en: "A lack of village facilities holds back the community's social activities."
+  activities_ms:
+    - "Tambah baik dewan serba guna: meja dan kerusi, 10 lampu kalimantan, rak buku dan 6 panel solar"
+    - "Sumbangan alat pembelajaran"
+    - "Hari Hala' Semai: senamrobik, sukan rakyat dan Malam Fiesta"
+    - "Bakul Kasih Rakyat"
+  activities_en:
+    - "Upgrading the multipurpose hall: tables and chairs, 10 lamps, bookshelves and 6 solar panels"
+    - "Donation of learning materials"
+    - "Hari Hala' Semai: aerobics, community games and a festive night"
+    - "Bakul Kasih Rakyat care packs"
+  impact_ms: "Fasiliti kampung yang lebih baik dan silaturahim masyarakat yang lebih erat."
+  impact_en: "Better village facilities and stronger community ties."
   image: ""

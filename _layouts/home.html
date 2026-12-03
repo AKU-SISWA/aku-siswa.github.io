@@ -4,48 +4,102 @@ layout: default
 {%- assign L = page.lang | default: "ms" -%}
 {%- assign s = site.data.settings -%}
 {%- assign t = site.data.i18n.sections -%}
+{%- assign ui = site.data.i18n.ui -%}
 {%- assign k_intro = "intro_" | append: L -%}
 {%- assign k_title = "title_" | append: L -%}
+{%- assign k_sum = "summary_" | append: L -%}
+{%- assign k_label = "label_" | append: L -%}
+{%- assign k_name = "name_" | append: L -%}
+{%- assign k_date = "date_" | append: L -%}
 {%- assign projects_page = site.pages | where: "ref", "projects" | where: "lang", L | first -%}
+{%- assign timeline_page = site.pages | where: "ref", "timeline" | where: "lang", L | first -%}
 
 <section class="hero">
+  <div class="blobs" aria-hidden="true"><span></span><span></span><span></span></div>
+  <svg class="hero-arcs" viewBox="0 0 600 600" aria-hidden="true">
+    <path d="M40 330 C 140 140, 400 90, 560 250" />
+    <path d="M90 430 C 200 260, 420 230, 540 360" />
+    <path d="M150 520 C 250 400, 420 380, 520 470" />
+  </svg>
   <div class="container hero-inner">
-    {%- if s.logo != "" -%}
-    <img class="hero-logo" src="{{ s.logo | relative_url }}" alt="Logo AKU-SISWA 3.0">
-    {%- else -%}
-    <div class="hero-logo hero-logo--empty">LOGO<br><small>[{{ site.data.i18n.ui.placeholder[L] }}]</small></div>
-    {%- endif -%}
-    <p class="hero-kicker">{{ site.organiser }}</p>
-    <h1 class="hero-title">AKU-SISWA 3.0</h1>
-    <p class="hero-sub">{{ site.full_name }}</p>
-    <p class="hero-slogan">“{{ site.data.i18n.ui.slogan[L] }}”</p>
-    {%- if site.data.i18n.ui.slogan_note[L] != "" %}<p class="hero-note">{{ site.data.i18n.ui.slogan_note[L] }}</p>{% endif %}
-    <div class="hero-intro">
-      {%- if s[k_intro] != "" -%}<p>{{ s[k_intro] }}</p>{%- else -%}<p>{% include ph.html label="Pengenalan ringkas / Short intro" %}</p>{%- endif -%}
+    <div class="hero-text">
+      <p class="chip reveal"><span class="dot"></span>{{ s.session }} · {{ site.organiser }}</p>
+      <h1 class="hero-title reveal">AKU-SISWA <span class="grad-text">3.0</span></h1>
+      <p class="hero-sub reveal">{{ site.full_name }}</p>
+      <p class="hero-slogan reveal">“{{ ui.slogan[L] }}”</p>
+      {%- if ui.slogan_note[L] != "" %}<p class="hero-note reveal">{{ ui.slogan_note[L] }}</p>{% endif %}
+      <p class="hero-intro reveal">{% if s[k_intro] != "" %}{{ s[k_intro] }}{% else %}{% include ph.html label="Pengenalan ringkas / Short intro" %}{% endif %}</p>
+      <div class="hero-actions reveal">
+        {% include donate-button.html class="btn--lg" %}
+        <a class="btn btn--glass magnetic btn--lg" href="{{ projects_page.url | relative_url }}">{{ ui.learn_more[L] }} <span aria-hidden="true">→</span></a>
+      </div>
     </div>
-    <div class="hero-actions">
-      {% include donate-button.html class="btn--lg" %}
-      <a class="btn btn--light" href="{{ projects_page.url | relative_url }}">{{ site.data.i18n.ui.learn_more[L] }}</a>
+    <div class="hero-visual reveal">
+      <div class="logo-orb tilt">
+        <img src="{{ s.logo | relative_url }}" alt="Logo Aspirasi Komuniti Unggul" width="900" height="343">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section stats-section">
+  <div class="container">
+    <h2 class="section-title reveal">{{ t.so_far[L] }}</h2>
+    <div class="grid grid--4">
+      {%- for st in site.data.stats -%}
+      <div class="stat glass tilt reveal" style="--d: {{ forloop.index0 }}">
+        <span class="stat-num" data-count="{{ st.number }}">{{ st.number }}</span>
+        <span class="stat-label">{{ st[k_label] }}</span>
+      </div>
+      {%- endfor -%}
     </div>
   </div>
 </section>
 
 <section class="section">
   <div class="container">
-    <h2 class="section-title">{{ t.our_projects[L] }}</h2>
+    <div class="section-head">
+      <h2 class="section-title reveal">{{ t.our_projects[L] }}</h2>
+      <a class="link-arrow reveal" href="{{ projects_page.url | relative_url }}">{{ ui.learn_more[L] }} →</a>
+    </div>
     <div class="grid grid--4">
       {%- for p in site.data.projects -%}
-      <a class="mini-card" href="{{ projects_page.url | relative_url }}#projek-{{ forloop.index }}">
-        <span class="mini-num">{{ forloop.index }}</span>
-        <span>{{ p[k_title] }}</span>
+      {%- assign fkey = "focus_" | append: p.focus -%}
+      <a class="proj-tile glass tilt reveal" style="--d: {{ forloop.index0 }}" href="{{ projects_page.url | relative_url }}#projek-{{ forloop.index }}">
+        <span class="proj-num">0{{ forloop.index }}</span>
+        {%- if p.focus %}<span class="tag tag--{{ p.focus }}">{{ t[fkey][L] }}</span>{% endif %}
+        <span class="proj-name">{{ p[k_title] }}</span>
+        <span class="proj-sum">{{ p[k_sum] | truncate: 110 }}</span>
       </a>
       {%- endfor -%}
     </div>
   </div>
 </section>
 
+{%- assign siri3 = site.data.timeline | where: "status", "planned" | first -%}
+{%- if siri3 and siri3.phases.size > 0 %}
+<section class="section section--tint">
+  <div class="container">
+    <div class="section-head">
+      <h2 class="section-title reveal">{{ t.phases[L] }}</h2>
+      <a class="link-arrow reveal" href="{{ timeline_page.url | relative_url }}">{{ site.data.i18n.nav[3][L] }} →</a>
+    </div>
+    <ol class="phase-strip">
+      {%- for ph in siri3.phases -%}
+      <li class="glass tilt reveal" style="--d: {{ forloop.index0 }}">
+        <span class="phase-num">{{ forloop.index }}</span>
+        <span class="phase-name">{{ ph[k_name] }}</span>
+        <span class="phase-date">{{ ph[k_date] }}</span>
+      </li>
+      {%- endfor -%}
+    </ol>
+  </div>
+</section>
+{%- endif %}
+
 <section class="cta-band">
-  <div class="container cta-inner">
+  <div class="blobs" aria-hidden="true"><span></span><span></span></div>
+  <div class="container cta-inner reveal">
     <div>
       <h2>{{ t.support_us[L] }}</h2>
       <p>{{ t.support_us_text[L] }}</p>

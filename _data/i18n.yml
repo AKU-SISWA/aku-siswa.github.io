@@ -117,6 +117,36 @@ sections:
   contact_lead:
     ms: "Ada soalan? Hubungi kami."
     en: "Have a question? Get in touch."
+  problem:
+    ms: "Masalah utama"
+    en: "Main problem"
+  activities:
+    ms: "Aktiviti dirancang (Siri 3)"
+    en: "Planned activities (Series 3)"
+  impact:
+    ms: "Impak dijangka"
+    en: "Expected impact"
+  focus_sosial:
+    ms: "Sosial"
+    en: "Social"
+  focus_ekonomi:
+    ms: "Ekonomi"
+    en: "Economic"
+  advisors:
+    ms: "Penasihat"
+    en: "Advisors"
+  committee:
+    ms: "Jawatankuasa Pelajar"
+    en: "Student Committee"
+  student_impact:
+    ms: "Impak kepada Mahasiswa"
+    en: "Impact on Students"
+  so_far:
+    ms: "Pencapaian Siri Lepas"
+    en: "Past Series at a Glance"
+  phases:
+    ms: "Fasa Siri 3"
+    en: "Series 3 Phases"
   email:
     ms: "E-mel"
     en: "E-mail"

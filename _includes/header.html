@@ -4,26 +4,10 @@
 {%- assign twin = site.pages | where: "ref", page.ref | where: "lang", other | first -%}
 <header class="site-header">
   <div class="container header-inner">
-    <a class="brand" href="{{ home.url | relative_url }}">
-      {%- if site.data.settings.logo != "" -%}
-      <img class="brand-logo" src="{{ site.data.settings.logo | relative_url }}" alt="Logo AKU-SISWA">
-      {%- else -%}
-      <span class="brand-logo brand-logo--empty" title="Logo">LOGO</span>
-      {%- endif -%}
+    <a class="brand" href="{{ home.url | relative_url }}" aria-label="AKU-SISWA 3.0">
+      <img class="brand-logo" src="{{ site.data.settings.logo_icon | relative_url }}" alt="" width="44" height="44">
       <span class="brand-name">AKU-SISWA <b>3.0</b></span>
     </a>
-
-    <div class="header-actions">
-      {%- if twin -%}
-      <a class="lang-switch" href="{{ twin.url | relative_url }}" hreflang="{{ other }}" lang="{{ other }}">
-        <span {% if L == "ms" %}class="on"{% endif %}>BM</span> | <span {% if L == "en" %}class="on"{% endif %}>EN</span>
-      </a>
-      {%- endif -%}
-      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">
-        <span class="menu-icon" aria-hidden="true"></span>
-        <span class="sr-only">{{ site.data.i18n.ui.menu[L] }}</span>
-      </button>
-    </div>
 
     <nav id="site-nav" class="site-nav" aria-label="Menu">
       <ul>
@@ -33,5 +17,18 @@
         {%- endfor -%}
       </ul>
     </nav>
+
+    <div class="header-actions">
+      {%- if twin -%}
+      <a class="lang-switch" href="{{ twin.url | relative_url }}" hreflang="{{ other }}" title="{% if L == 'ms' %}English{% else %}Bahasa Melayu{% endif %}">
+        <span class="{% if L == 'ms' %}on{% endif %}">BM</span><span class="{% if L == 'en' %}on{% endif %}">EN</span>
+      </a>
+      {%- endif -%}
+      {% include donate-button.html class="btn--sm hide-sm" %}
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="menu-icon" aria-hidden="true"></span>
+        <span class="sr-only">{{ site.data.i18n.ui.menu[L] }}</span>
+      </button>
+    </div>
   </div>
 </header>
