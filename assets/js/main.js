@@ -1,4 +1,4 @@
-/* AKU-SISWA 3.0 – small scripts:
+/* AKU-SISWA – small scripts:
    1. Mobile menu open/close
    2. Visual effects: scroll-in animation, number counters,
       magnetic buttons, card tilt and mouse light

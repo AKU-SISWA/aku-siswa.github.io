@@ -1,6 +1,6 @@
-# AKU-SISWA 3.0 – laman portfolio / portfolio website
+# AKU-SISWA – laman portfolio / portfolio website
 
-Aspirasi Komuniti Unggul 3.0, Kolej Ibrahim Yaakub, UKM.
+Aspirasi Komuniti Unggul (AKU-SISWA), Kolej Ibrahim Yaakub, UKM.
 Built with Jekyll for GitHub Pages. Text and photos are edited in **Pages CMS** (https://app.pagescms.org).
 
 ## Set up the editor account (owner does this once)

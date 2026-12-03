@@ -1,7 +1,8 @@
-# AKU-SISWA 3.0 portfolio website
+# AKU-SISWA portfolio website
 
 ## Goal
-A free portfolio website for Aspirasi Komuniti Unggul 3.0 (AKU-SISWA), Kolej Ibrahim Yaakub, UKM.
+A free portfolio website for Aspirasi Komuniti Unggul (AKU-SISWA), Kolej Ibrahim Yaakub, UKM.
+Site name is "AKU-SISWA" without a number: the programme runs in series (Siri 1, 2, 3, ...), so refer to a series as "Siri N".
 I build the foundation. A non-coder will add text and photos later.
 
 ## Stack
