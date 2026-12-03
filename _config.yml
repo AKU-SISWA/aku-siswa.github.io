@@ -5,10 +5,9 @@ title: "AKU-SISWA 3.0"
 full_name: "Aspirasi Komuniti Unggul 3.0"
 organiser: "Kolej Ibrahim Yaakub, UKM"
 
-# Leave baseurl empty for now. When GitHub Pages is turned on for a
-# project site, it becomes "/aku-siswa" (the repository name).
-baseurl: ""
-url: ""
+# Web address: https://amzarazizol.github.io/aku-siswa/
+baseurl: "/aku-siswa"
+url: "https://amzarazizol.github.io"
 
 # Web3Forms access key for the contribution form.
 # PLACEHOLDER: replace with the real key when it is provided.
