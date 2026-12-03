@@ -6,7 +6,7 @@ full_name: "Aspirasi Komuniti Unggul"
 organiser: "Kolej Ibrahim Yaakub, UKM"
 
 # Web address: https://amzarazizol.github.io/aku-siswa/
-baseurl: "/aku-siswa"
+baseurl: ""
 url: "https://aku-siswa.github.io"
 
 # The contribution form is a Google Form. Its link is in
