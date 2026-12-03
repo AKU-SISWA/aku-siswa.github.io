@@ -1,75 +1,77 @@
-# General settings edited in Pages CMS.
-# Leave a field empty ("") to show the "To be updated" placeholder on the site.
-
-# Target amount (e.g. "RM 50,000"). PLACEHOLDER until confirmed.
-target_amount: ""
-
-# Number of Siri 3 care packs (bakul kasih, planned). PLACEHOLDER until confirmed.
-siri3_care_packs: ""
-
-# Session shown on the home page
-session: "Sesi 2026/2027"
-
-# Home page short introduction
-intro_ms: "Program komuniti anjuran Kolej Ibrahim Yaakub, UKM bersama masyarakat Orang Asli di Kampung Senangkar dan Kampung Abu, Cameron Highlands, dengan dua fokus utama: sosial dan ekonomi."
-intro_en: "A community programme by Kolej Ibrahim Yaakub, UKM, together with the Orang Asli communities of Kampung Senangkar and Kampung Abu, Cameron Highlands, with two main focuses: social and economic."
-
-# About page
-about_ms: "Aspirasi Komuniti Unggul (AKU-SISWA) ialah program anjuran Timbalan Ketua Eksekutif Kolej Ibrahim Yaakub, Universiti Kebangsaan Malaysia. Selepas Siri 1 dan Siri 2, Siri 3 (Sesi 2026/2027) sedang dirancang bersama masyarakat Orang Asli di Cameron Highlands, Pahang."
-about_en: "Aspirasi Komuniti Unggul (AKU-SISWA) is a programme organised by the Deputy Chief Executive of Kolej Ibrahim Yaakub, Universiti Kebangsaan Malaysia. After Series 1 and Series 2, Series 3 (Session 2026/2027) is being planned with the Orang Asli communities of Cameron Highlands, Pahang."
-social_focus_ms: "Menambah baik kemudahan kampung: pemasangan lampu jalan solar dan penambahbaikan fasiliti melalui Projek Impian Komuniti, untuk keselamatan, pendidikan dan aktiviti sosial masyarakat."
-social_focus_en: "Improving village facilities: installing solar street lamps and upgrading facilities through Projek Impian Komuniti, for safety, education and community activities."
-economic_focus_ms: "Membina kemahiran keusahawanan digital melalui Bengkel Asli Preneur dan memperkenalkan pertanian moden (hidroponik) melalui Taman AKU-SISWA."
-economic_focus_en: "Building digital entrepreneurship skills through Bengkel Asli Preneur and introducing modern farming (hydroponics) through Taman AKU-SISWA."
-villages_ms: "Taburan komuniti Orang Asli: seramai 95,342 orang di Pahang dan 9,811 orang di Cameron Highlands. Siri 3 memberi tumpuan kepada Kampung Senangkar dan Kampung Abu."
-villages_en: "Orang Asli population: 95,342 people in Pahang and 9,811 in Cameron Highlands. Series 3 focuses on Kampung Senangkar and Kampung Abu."
-
-# Skills students gain (About page, "Impak program")
+session: Sesi 2026/2027
+logo: /assets/img/uploads/AKUSISWA HITAM-1.png
+logo_white: /assets/img/uploads/AKUSISWA PUTIH-1.png
+intro_ms: >-
+  Program komuniti anjuran mahasiswa/i Kolej Ibrahim Yaakub, UKM bersama
+  masyarakat Orang Asli di Kampung Senangkar dan Kampung Abu, Cameron Highlands,
+  dengan dua fokus utama: sosial dan ekonomi.
+intro_en: >-
+  A community programme by Kolej Ibrahim Yaakub, UKM, together with the Orang
+  Asli communities of Kampung Senangkar and Kampung Abu, Cameron Highlands, with
+  two main focuses: social and economic.
+about_ms: >-
+  Aspirasi Komuniti Unggul (AKU-SISWA) ialah program anjuran Timbalan Ketua
+  Eksekutif Kolej Ibrahim Yaakub, Universiti Kebangsaan Malaysia. Selepas Siri 1
+  dan Siri 2, Siri 3 (Sesi 2026/2027) sedang dirancang bersama masyarakat Orang
+  Asli di Cameron Highlands, Pahang.
+about_en: >-
+  Aspirasi Komuniti Unggul (AKU-SISWA) is a programme organised by the Deputy
+  Chief Executive of Kolej Ibrahim Yaakub, Universiti Kebangsaan Malaysia. After
+  Series 1 and Series 2, Series 3 (Session 2026/2027) is being planned with the
+  Orang Asli communities of Cameron Highlands, Pahang.
+social_focus_ms: >-
+  Menambah baik kemudahan kampung: pemasangan lampu jalan solar dan
+  penambahbaikan fasiliti melalui Projek Impian Komuniti, untuk keselamatan,
+  pendidikan dan aktiviti sosial masyarakat.
+social_focus_en: >-
+  Improving village facilities: installing solar street lamps and upgrading
+  facilities through Projek Impian Komuniti, for safety, education and community
+  activities.
+economic_focus_ms: >-
+  Membina kemahiran keusahawanan digital melalui Bengkel Asli Preneur dan
+  memperkenalkan pertanian moden (hidroponik) melalui Taman AKU-SISWA.
+economic_focus_en: >-
+  Building digital entrepreneurship skills through Bengkel Asli Preneur and
+  introducing modern farming (hydroponics) through Taman AKU-SISWA.
+villages_ms: >-
+  Taburan komuniti Orang Asli: seramai 95,342 orang di Pahang dan 9,811 orang di
+  Cameron Highlands. Siri 3 memberi tumpuan kepada Kampung Senangkar dan Kampung
+  Abu.
+villages_en: >-
+  Orang Asli population: 95,342 people in Pahang and 9,811 in Cameron Highlands.
+  Series 3 focuses on Kampung Senangkar and Kampung Abu.
 student_impact_ms:
-  - "Tanggungjawab sosial"
-  - "Komunikasi"
-  - "Pengurusan maklumat"
-  - "Nilai, sikap, etika dan profesionalisme"
-  - "Pemikiran kritikal dan penyelesaian masalah"
-  - "Kepimpinan dan kerja berpasukan"
-  - "Kreatif dan inovatif"
+  - Tanggungjawab sosial
+  - Komunikasi
+  - Pengurusan maklumat
+  - Nilai, sikap, etika dan profesionalisme
+  - Pemikiran kritikal dan penyelesaian masalah
+  - Kepimpinan dan kerja berpasukan
+  - Kreatif dan inovatif
 student_impact_en:
-  - "Social responsibility"
-  - "Communication"
-  - "Information management"
-  - "Values, attitude, ethics and professionalism"
-  - "Critical thinking and problem solving"
-  - "Leadership and teamwork"
-  - "Creativity and innovation"
-
-# Sponsor benefits. Do NOT add tax exemption until approval is confirmed.
+  - Social responsibility
+  - Communication
+  - Information management
+  - Values, attitude, ethics and professionalism
+  - Critical thinking and problem solving
+  - Leadership and teamwork
+  - Creativity and innovation
 sponsor_benefits_ms:
-  - "Paparan logo dalam bahan bercetak"
-  - "Paparan logo dalam media sosial"
-  - "Sijil penghargaan program"
-  - "Cenderamata program"
-  - "Pengiktirafan penaja dalam sidang media dan akhbar"
+  - Paparan logo dalam bahan bercetak
+  - Paparan logo dalam media sosial
+  - Sijil penghargaan program
+  - Cenderamata program
+  - Pengiktirafan penaja dalam sidang media dan akhbar
 sponsor_benefits_en:
-  - "Logo shown on printed materials"
-  - "Logo shown on social media"
-  - "Programme certificate of appreciation"
-  - "Programme souvenir"
-  - "Sponsor recognition at press conferences and in newspapers"
-
-# Sponsors page intro
-sponsors_intro_ms: "Terima kasih kepada 27 penaja dan rakan kolaborasi kami."
-sponsors_intro_en: "Thank you to our 27 sponsors and collaboration partners."
-
-# Contact details to publish. PLACEHOLDER until confirmed.
-contact_email: ""
-contact_phone: ""
-contact_address_ms: ""
-contact_address_en: ""
-instagram: ""
-facebook: ""
-tiktok: ""
-
-# Logos
-logo: "/assets/img/logo-full.webp"
-logo_white: "/assets/img/logo-full-white.webp"
-logo_icon: "/assets/img/logo-icon.webp"
+  - Logo shown on printed materials
+  - Logo shown on social media
+  - Programme certificate of appreciation
+  - Programme souvenir
+  - Sponsor recognition at press conferences and in newspapers
+sponsors_intro_ms: Terima kasih kepada 27 penaja dan rakan kolaborasi kami.
+sponsors_intro_en: Thank you to our 27 sponsors and collaboration partners.
+contact_email: akusiswakiy@gmail.com
+contact_phone: "0183626193"
+contact_address_ms: KOLEJ IBRAHIM YAAKUB UNIVERSITI KEBANGSAAN MALAYSIA 43600 BANGI SELANGOR
+contact_address_en: KOLEJ IBRAHIM YAAKUB UNIVERSITI KEBANGSAAN MALAYSIA 43600 BANGI SELANGOR
+instagram: https://www.instagram.com/officialakusiswa?utm_source=ig_web_button_share_sheet&lqvp=ZDNlZDc0MzIxNw==
