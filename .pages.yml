@@ -169,7 +169,5 @@ content:
     fields:
       - { name: name, label: "Nama penaja / Sponsor name", type: string }
       - { name: session, label: "Sesi / Session (cth. Sesi 2026/2027)", type: string }
-      - { name: logo, label: "Logo penuh (teks gelap) / Full logo (dark text)", type: image }
-      - { name: logo_white, label: "Logo penuh (teks putih) / Full logo (white text)", type: image }
-      - { name: logo_icon, label: "Ikon logo / Logo icon", type: image }
+      - { name: logo, label: "Logo (PNG lut sinar paling cantik) / Logo (transparent PNG looks best)", type: image }
       - { name: link, label: "Laman web (pilihan) / Website (optional)", type: string }
