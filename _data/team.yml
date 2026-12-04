@@ -22,6 +22,7 @@
   group: committee
   role_ms: Timbalan Ketua Pengarah 2
   role_en: Deputy Director 2
+  photo: /assets/img/uploads/SYAFIQ.png
 - name: Amirah Zafeerah
   group: committee
   role_ms: Setiausaha
@@ -36,7 +37,9 @@
   group: committee
   role_ms: Bendahari
   role_en: Treasurer
+  photo: /assets/img/uploads/DINA.png
 - name: Ilhan Rafie
   group: committee
   role_ms: Timbalan Bendahari
   role_en: Deputy Treasurer
+  photo: /assets/img/uploads/ILHAN.png
