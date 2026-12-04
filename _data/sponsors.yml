@@ -8,14 +8,19 @@
   session: 2025/2026
   logo: /assets/img/uploads/Mardi-logo.svg.png
   logo_white: /assets/img/uploads/Mardi-logo.svg.png
-  logo_icon: /assets/img/uploads/Mardi-logo.svg.png
   link: "-"
 - name: Zakat UKM
   session: 2025/2026
   logo: /assets/img/uploads/LOGO-ZAKAT-UKM.jpg
   logo_white: /assets/img/uploads/LOGO-ZAKAT-UKM-1.jpg
-  logo_icon: /assets/img/uploads/LOGO-ZAKAT-UKM-2.jpg
   link: "-"
 - name: Yayasan Canselor
   session: 2025/2026
   logo: /assets/img/uploads/Gemini_Generated_Image_olpwdbolpwdbolpw.png
+- name: Yayasan Kosma
+  session: 2025/2026
+  logo: /assets/img/uploads/Logo-Baru-Yayasan-2025-CONFIRM-rk07wdgjsfbuplqaim6oqsl9n4ryvguv2zllqgfxt2.png
+- name: Gabungan Pertubuhan Sukarelawan Kebajikan Pahang
+  session: 2025/2026
+  logo: /assets/img/uploads/308617601_401474622148868_3702491005061562915_n.jpg
+  link: "-"
