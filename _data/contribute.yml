@@ -1,3 +1,6 @@
+target_amount: RM 5,000
+google_form_ms: https://forms.gle/VcRKdn9vuDFcDV1U8
+google_form_en: https://forms.gle/VcRKdn9vuDFcDV1U8
 lead_ms: >-
   Sumbangan wang, barangan atau tenaga sukarelawan membantu kami melaksanakan
   Siri 3.
@@ -16,7 +19,7 @@ benefits_en:
   - Sponsor recognition at press conferences and in newspapers
 steps_ms:
   - Tekan butang Sumbang.
-  - "Isi borang: wang, barangan atau sukarelawan."
+  - "Isi borang: maklumat (nama, alamat dan no. telefon)"
   - Pasukan kami akan menghubungi anda.
 steps_en:
   - Press the Contribute button.
