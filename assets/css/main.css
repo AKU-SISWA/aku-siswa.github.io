@@ -523,6 +523,8 @@ abbr[title] { color: #c0392b; text-decoration: none; }
 .gform { display: block; width: 100%; height: min(70vh, 900px); border: 0; }
 .gform-loading { position: absolute; inset: 0; display: grid; place-items: center; margin: 0; color: var(--muted); font-weight: 600; }
 .gform-ready .gform-loading { display: none; }
+.gform-button { text-align: center; padding: 28px 12px; border-radius: 18px; background: var(--tint); margin: 8px 0 4px; }
+.gform-button .muted { margin: .8em 0 0; }
 .gform-open { font-size: .88rem; margin: 0 0 12px; }
 .form-notice { padding: 10px 14px; border-radius: 12px; font-weight: 600; background: #fff1c9; color: #7a5b00; border: 1.5px dashed #d9a400; }
 .form-status { padding: 10px 14px; border-radius: 12px; font-weight: 600; }

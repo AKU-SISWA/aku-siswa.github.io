@@ -25,13 +25,20 @@
     <p class="form-intro">{{ f.intro[L] }}</p>
     <p class="form-warn">{{ f.no_sensitive[L] }}</p>
 
-    {%- if gf and gf != "" %}
+    {%- if gf and gf != "" and gf contains "docs.google.com/forms" %}
     <div class="gform-wrap">
       <p class="gform-loading">{{ f.loading[L] }}</p>
       <!-- The Google Form loads only when the pop-up opens (data-src) -->
       <iframe class="gform" data-src="{{ gf_embed }}" title="{{ f.title[L] }}" loading="lazy"></iframe>
     </div>
     <p class="gform-open"><a href="{{ gf_open }}" target="_blank" rel="noopener">{{ f.open_tab[L] }} ↗</a></p>
+    {%- elsif gf and gf != "" %}
+    <!-- Short links (forms.gle) and other form sites cannot be shown inside the
+         pop-up, so we show a button that opens the form in a new tab instead. -->
+    <div class="gform-button">
+      <a class="btn btn--primary btn--lg magnetic" href="{{ gf_open }}" target="_blank" rel="noopener">{{ f.open_btn[L] }} ↗</a>
+      <p class="muted">{{ f.open_note[L] }}</p>
+    </div>
     {%- else %}
     <!-- Shown while no Google Form link is set in settings -->
     <p class="form-notice">{{ f.not_active[L] }}</p>

@@ -179,6 +179,12 @@ form:
   loading:
     ms: "Memuatkan borang..."
     en: "Loading form..."
+  open_btn:
+    ms: "Buka Borang Sumbangan"
+    en: "Open Contribution Form"
+  open_note:
+    ms: "Borang akan dibuka dalam tab baharu."
+    en: "The form opens in a new tab."
   close:
     ms: "Tutup"
     en: "Close"
