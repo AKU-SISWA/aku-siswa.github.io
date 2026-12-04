@@ -54,9 +54,9 @@ layout: default
       {%- for sp in site.data.sponsors -%}
       <div class="sponsor glass tilt reveal" style="--d: {{ forloop.index0 | modulo: 4 }}">
         {%- if sp.logo and sp.logo != "" -%}
-          {%- if sp.link and sp.link != "" %}<a href="{{ sp.link }}" target="_blank" rel="noopener">{% endif -%}
+          {%- if sp.link contains "http" %}<a href="{{ sp.link }}" target="_blank" rel="noopener">{% endif -%}
           <img src="{{ sp.logo | relative_url }}" alt="{{ sp.name | escape }}" loading="lazy">
-          {%- if sp.link and sp.link != "" %}</a>{% endif -%}
+          {%- if sp.link contains "http" %}</a>{% endif -%}
         {%- else -%}
           <span class="sponsor-empty">{% if sp.name and sp.name != "" %}{{ sp.name }}{% else %}LOGO{% endif %}<br><small>[{{ site.data.i18n.ui.placeholder[L] }}]</small></span>
         {%- endif -%}
