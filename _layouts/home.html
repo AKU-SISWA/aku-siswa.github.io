@@ -67,7 +67,7 @@ layout: default
 {%- assign reps = 8 | divided_by: sps.size | plus: 1 -%}
 {%- capture mq_items -%}
 {%- for r in (1..reps) -%}{%- for sp in sps -%}
-<li class="mq-item glass">
+<li class="mq-item">
   {%- if sp.logo and sp.logo != "" -%}
     {%- if sp.link contains "http" %}<a href="{{ sp.link }}" target="_blank" rel="noopener">{% endif -%}
     <img src="{{ sp.logo | relative_url }}" alt="{{ sp.name | escape }}" loading="lazy">
