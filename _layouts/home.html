@@ -56,6 +56,41 @@ layout: default
   </div>
 </section>
 
+{%- comment -%}
+  Moving strip of sponsor / partner logos (right to left, loops forever).
+  Logos come from _data/sponsors.yml ("Penaja / Sponsors" in Pages CMS).
+  The list is repeated so the strip is always full, then copied once more
+  so the loop has no gap. The copy is hidden from screen readers.
+{%- endcomment -%}
+{%- assign sps = site.data.sponsors -%}
+{%- if sps and sps.size > 0 %}
+{%- assign reps = 8 | divided_by: sps.size | plus: 1 -%}
+{%- capture mq_items -%}
+{%- for r in (1..reps) -%}{%- for sp in sps -%}
+<li class="mq-item glass">
+  {%- if sp.logo and sp.logo != "" -%}
+    {%- if sp.link and sp.link != "" %}<a href="{{ sp.link }}" target="_blank" rel="noopener">{% endif -%}
+    <img src="{{ sp.logo | relative_url }}" alt="{{ sp.name | escape }}" loading="lazy">
+    {%- if sp.link and sp.link != "" %}</a>{% endif -%}
+  {%- else -%}
+    <span class="sponsor-empty">{% if sp.name and sp.name != "" %}{{ sp.name }}{% else %}LOGO{% endif %}<br><small>[{{ ui.placeholder[L] }}]</small></span>
+  {%- endif -%}
+</li>
+{%- endfor -%}{%- endfor -%}
+{%- endcapture -%}
+<section class="section partners-section">
+  <div class="container">
+    <h2 class="section-title reveal">{{ t.partners[L] }}</h2>
+  </div>
+  <div class="marquee" style="--dur: {{ sps.size | times: reps | times: 4 }}s">
+    <div class="marquee-track">
+      <ul class="marquee-group">{{ mq_items }}</ul>
+      <ul class="marquee-group" aria-hidden="true">{{ mq_items | replace: '<a ', '<a tabindex="-1" ' }}</ul>
+    </div>
+  </div>
+</section>
+{%- endif %}
+
 <section class="section">
   <div class="container">
     <div class="section-head">

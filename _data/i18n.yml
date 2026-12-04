@@ -102,6 +102,9 @@ sections:
   sponsors:
     ms: "Penaja"
     en: "Sponsors"
+  partners:
+    ms: "Penaja & Rakan Kerjasama"
+    en: "Sponsors & Partners"
   target:
     ms: "Sasaran Dana"
     en: "Funding Target"
