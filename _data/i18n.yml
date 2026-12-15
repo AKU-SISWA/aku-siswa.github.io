@@ -191,3 +191,10 @@ form:
   not_active:
     ms: "Borang sumbangan akan dibuka tidak lama lagi."
     en: "The contribution form will open soon."
+
+# Countdown on the home page
+countdown:
+  days:    { ms: "Hari",  en: "Days" }
+  hours:   { ms: "Jam",   en: "Hours" }
+  minutes: { ms: "Minit", en: "Minutes" }
+  seconds: { ms: "Saat",  en: "Seconds" }

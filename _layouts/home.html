@@ -42,6 +42,34 @@ layout: default
   </div>
 </section>
 
+{%- comment -%}
+  Countdown to the programme. Date and titles are in Tetapan Umum (Pages CMS).
+  The numbers are filled in by assets/js/main.js; Malaysia time (UTC+8).
+{%- endcomment -%}
+{%- assign cd_date = s.countdown_date | date: "%Y-%m-%d" -%}
+{%- if s.countdown_date and cd_date != "" %}
+{%- assign cd = site.data.i18n.countdown -%}
+{%- assign k_cdl = "countdown_label_" | append: L -%}
+{%- assign k_cdd = "countdown_done_" | append: L -%}
+<section class="section countdown-section">
+  <div class="container">
+    <div class="countdown glass reveal" data-countdown="{{ cd_date }}T00:00:00+08:00">
+      <div class="countdown-text">
+        <p class="eyebrow">{{ s[k_cdl] | default: s.countdown_label_ms }}</p>
+        <p class="countdown-date">{% if L == "en" %}{{ s.countdown_date | date: "%-d %B %Y" }}{% else %}{{ s.countdown_date | date: "%-d" }} {% assign mi = s.countdown_date | date: "%-m" | minus: 1 %}{{ "Januari,Februari,Mac,April,Mei,Jun,Julai,Ogos,September,Oktober,November,Disember" | split: "," | slice: mi }} {{ s.countdown_date | date: "%Y" }}{% endif %}</p>
+      </div>
+      <div class="countdown-boxes" aria-live="off">
+        <div class="cd-box"><span class="cd-num" data-cd="d">--</span><span class="cd-unit">{{ cd.days[L] }}</span></div>
+        <div class="cd-box"><span class="cd-num" data-cd="h">--</span><span class="cd-unit">{{ cd.hours[L] }}</span></div>
+        <div class="cd-box"><span class="cd-num" data-cd="m">--</span><span class="cd-unit">{{ cd.minutes[L] }}</span></div>
+        <div class="cd-box"><span class="cd-num" data-cd="s">--</span><span class="cd-unit">{{ cd.seconds[L] }}</span></div>
+      </div>
+      <p class="countdown-done" hidden>{{ s[k_cdd] | default: s.countdown_done_ms }}</p>
+    </div>
+  </div>
+</section>
+{%- endif %}
+
 <section class="section stats-section">
   <div class="container">
     <h2 class="section-title reveal">{{ t.so_far[L] }}</h2>

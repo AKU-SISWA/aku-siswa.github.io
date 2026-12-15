@@ -113,6 +113,32 @@
   var frame = dialog.querySelector("iframe.gform");
 
   // Every "Sumbang" button opens the pop-up
+  /* ---------- Countdown on the home page ---------- */
+  document.querySelectorAll("[data-countdown]").forEach(function (box) {
+    var target = new Date(box.getAttribute("data-countdown")).getTime();
+    if (isNaN(target)) return;
+    var parts = {};
+    box.querySelectorAll("[data-cd]").forEach(function (el) { parts[el.getAttribute("data-cd")] = el; });
+    var pad = function (n) { return (n < 10 ? "0" : "") + n; };
+    var timer;
+    function tick() {
+      var left = target - Date.now();
+      if (left <= 0) {
+        clearInterval(timer);
+        box.querySelector(".countdown-boxes").hidden = true;
+        box.querySelector(".countdown-done").hidden = false;
+        return;
+      }
+      var sec = Math.floor(left / 1000);
+      parts.d.textContent = Math.floor(sec / 86400);
+      parts.h.textContent = pad(Math.floor(sec % 86400 / 3600));
+      parts.m.textContent = pad(Math.floor(sec % 3600 / 60));
+      parts.s.textContent = pad(sec % 60);
+    }
+    tick();
+    timer = setInterval(tick, 1000);
+  });
+
   document.querySelectorAll("[data-open-form]").forEach(function (btn) {
     btn.addEventListener("click", function () {
       // Load the Google Form only now, so pages stay fast

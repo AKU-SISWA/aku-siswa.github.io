@@ -14,6 +14,11 @@ content:
     fields:
       - { name: siri3_care_packs, label: "Bilangan pek penjagaan Siri 3 / Siri 3 care packs – kosongkan jika belum sah", type: string }
       - { name: session, label: "Sesi / Session (cth. Sesi 2026/2027)", type: string }
+      - { name: countdown_date, label: "Tarikh kira detik (Utama) / Countdown date – kosongkan untuk sembunyi / leave empty to hide", type: date }
+      - { name: countdown_label_ms, label: "Tajuk kira detik (BM)", type: string }
+      - { name: countdown_label_en, label: "Countdown title (EN)", type: string }
+      - { name: countdown_done_ms, label: "Mesej selepas tarikh tiba (BM)", type: string }
+      - { name: countdown_done_en, label: "Message after the date (EN)", type: string }
       - { name: logo, label: "Logo penuh (teks gelap) / Full logo (dark text)", type: image }
       - { name: logo_white, label: "Logo penuh (teks putih) / Full logo (white text)", type: image }
       - { name: logo_icon, label: "Ikon logo / Logo icon", type: image }

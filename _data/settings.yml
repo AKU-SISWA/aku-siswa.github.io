@@ -1,4 +1,9 @@
 session: Sesi 2026/2027
+countdown_date: "2027-04-20"
+countdown_label_ms: Menuju Pelaksanaan Siri 3
+countdown_label_en: Countdown to Series 3
+countdown_done_ms: Tarikh pelaksanaan Siri 3 telah tiba.
+countdown_done_en: The Series 3 implementation date has arrived.
 logo: /assets/img/uploads/AKUSISWA HITAM-1.png
 logo_white: /assets/img/uploads/AKUSISWA PUTIH-1.png
 intro_ms: >-
